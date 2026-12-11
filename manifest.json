@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "PayPal Developer Inviter",
+  "version": "1.2.0",
+  "description": "Automated PayPal business user login, 2FA, and developer invitation workflow.",
+  "permissions": ["storage", "tabs", "scripting", "browsingData"],
+  "host_permissions": [
+    "https://www.paypal.com/*",
+    "https://hskkzifamtgoogdtkjic.supabase.co/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.paypal.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

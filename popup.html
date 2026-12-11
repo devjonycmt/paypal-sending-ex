@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>PayPal Developer Inviter</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        width: 360px;
+        padding: 12px;
+        margin: 0;
+        background: #f8fafc;
+        color: #0f172a;
+      }
+      h3 {
+        margin: 0 0 8px;
+        font-size: 14px;
+      }
+      .section {
+        background: #ffffff;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+        padding: 10px;
+        margin-bottom: 10px;
+      }
+      .license-box {
+        background: #0f172a;
+        color: #f8fafc;
+        border: 1px solid #334155;
+        border-radius: 8px;
+        padding: 10px;
+        margin-bottom: 10px;
+      }
+      .license-box h3 {
+        color: #38bdf8;
+      }
+      .license-box input {
+        background: #1e293b;
+        color: #f8fafc;
+        border-color: #475569;
+      }
+      label {
+        display: block;
+        font-size: 12px;
+        font-weight: bold;
+        margin-top: 6px;
+        margin-bottom: 3px;
+      }
+      input,
+      textarea {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 6px 8px;
+        border: 1px solid #94a3b8;
+        border-radius: 5px;
+        font-size: 12px;
+      }
+      textarea {
+        resize: vertical;
+      }
+      .row {
+        display: flex;
+        gap: 6px;
+        margin-top: 8px;
+      }
+      button {
+        flex: 1;
+        padding: 7px 8px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: bold;
+      }
+      .btn-primary {
+        background: #0070ba;
+        color: #fff;
+      }
+      .btn-success {
+        background: #16a34a;
+        color: #fff;
+      }
+      .btn-secondary {
+        background: #475569;
+        color: #fff;
+      }
+      .btn-danger {
+        background: #dc2626;
+        color: #fff;
+      }
+      .btn-verify {
+        background: #22c55e;
+        color: #052e16;
+      }
+      .report-label {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 12px;
+        font-weight: bold;
+        margin-top: 8px;
+        margin-bottom: 3px;
+      }
+      .badge-success {
+        color: #15803d;
+      }
+      .badge-back {
+        color: #b91c1c;
+      }
+      #licenseStatus {
+        margin-top: 6px;
+        font-size: 11px;
+        font-weight: bold;
+        line-height: 1.4;
+      }
+      #status {
+        margin-top: 6px;
+        font-size: 12px;
+        font-weight: bold;
+        color: #0f766e;
+        min-height: 16px;
+      }
+      .locked-section {
+        opacity: 0.4;
+        pointer-events: none;
+        user-select: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="license-box">
+      <h3>Daily License Key (Single PC Lock)</h3>
+      <label for="licenseKeyInput" style="color: #cbd5e1"
+        >Enter Today's Key</label
+      >
+      <input
+        type="text"
+        id="licenseKeyInput"
+        placeholder="e.g. NEXA-DAY-849201"
+        autocomplete="off"
+      />
+      <div class="row">
+        <button id="verifyLicenseBtn" class="btn-verify">
+          Verify & Lock PC
+        </button>
+      </div>
+      <div id="licenseStatus" style="color: #fbbf24">License not verified</div>
+    </div>
+
+    <div id="mainAppSections">
+      <div class="section">
+        <h3>1. Account Login</h3>
+        <label for="email">PayPal Email</label>
+        <input type="email" id="email" placeholder="business@example.com" />
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter password" />
+
+        <label for="totpSecret">2FA Secret Key (Authenticator Base32)</label>
+        <input
+          type="text"
+          id="totpSecret"
+          placeholder="e.g. JBSWY3DPEHPK3PXP"
+          autocomplete="off"
+        />
+
+        <div class="row">
+          <button id="saveLoginBtn" class="btn-secondary">Save Login</button>
+          <button id="startLoginBtn" class="btn-primary">
+            Clear Data & Login
+          </button>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>2. Developer Mail Invite</h3>
+        <label for="inviteEmails"
+          >Developer Emails (one per line or comma separated)</label
+        >
+        <textarea
+          id="inviteEmails"
+          rows="4"
+          placeholder="dev1@example.com&#10;dev2@example.com"
+        ></textarea>
+
+        <div class="row">
+          <button id="saveMailsBtn" class="btn-secondary">Save Mails</button>
+          <button id="sendInvitesBtn" class="btn-success">Send Invites</button>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>3. Mail Report</h3>
+
+        <div class="report-label">
+          <span class="badge-success"
+            >Success Mails (<span id="successCount">0</span>)</span
+          >
+          <button
+            id="copySuccessBtn"
+            class="btn-secondary"
+            style="flex: 0 0 auto; padding: 3px 8px; font-size: 11px"
+          >
+            Copy
+          </button>
+        </div>
+        <textarea
+          id="successReportBox"
+          rows="3"
+          readonly
+          placeholder="Successful invite emails will appear here..."
+        ></textarea>
+
+        <div class="report-label">
+          <span class="badge-back"
+            >Back Mails (<span id="backCount">0</span>)</span
+          >
+          <button
+            id="copyBackBtn"
+            class="btn-secondary"
+            style="flex: 0 0 auto; padding: 3px 8px; font-size: 11px"
+          >
+            Copy
+          </button>
+        </div>
+        <textarea
+          id="backReportBox"
+          rows="3"
+          readonly
+          placeholder="Back / error emails will appear here..."
+        ></textarea>
+
+        <div class="row">
+          <button id="downloadReportBtn" class="btn-primary">
+            Download Report
+          </button>
+          <button id="clearReportBtn" class="btn-danger">Clear Report</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="status"></div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
