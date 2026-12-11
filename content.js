@@ -1,1 +1,1179 @@
-const a0_0x46300f=a0_0x4c15;(function(_0x19d9bf,_0x362414){const _0x2babef=a0_0x4c15,_0x167213=_0x19d9bf();while(!![]){try{const _0x1c87f2=-parseInt(_0x2babef(0x26f))/0x1*(parseInt(_0x2babef(0x1fb))/0x2)+-parseInt(_0x2babef(0x23a))/0x3*(parseInt(_0x2babef(0x1e9))/0x4)+parseInt(_0x2babef(0x20c))/0x5*(parseInt(_0x2babef(0x271))/0x6)+parseInt(_0x2babef(0x23b))/0x7*(-parseInt(_0x2babef(0x235))/0x8)+parseInt(_0x2babef(0x246))/0x9+-parseInt(_0x2babef(0x232))/0xa+-parseInt(_0x2babef(0x1c8))/0xb*(-parseInt(_0x2babef(0x1d3))/0xc);if(_0x1c87f2===_0x362414)break;else _0x167213['push'](_0x167213['shift']());}catch(_0x2618bd){_0x167213['push'](_0x167213['shift']());}}}(a0_0x20eb,0xaedd7));const TARGET_USERS_URL=a0_0x46300f(0x206),SUPABASE_URL=a0_0x46300f(0x23e),SUPABASE_PUBLISHABLE_KEY=a0_0x46300f(0x202);let isPaused=![],isLoopRunning=![],isLoginSuccess=![],loginTimer=null;function a0_0x20eb(){const _0x6004dc=['Status:\x20','reload','continue','toLowerCase','/rest/v1/rpc/verify_daily_license','sign','pp-back-num','clientX','canvas','input','getOwnPropertyDescriptor','pp-ctrl-banner','pp-ctrl-header','some','#cbd5e1','label,\x20div,\x20p,\x20span','deviceMemory','pp-report-btn','querySelector','change','maxLength','parentElement','value','pp-report-panel','block','verify','label','button,\x20a','bottom','pow','other\x20users','pointerup','replace','ppInviteEmailsRaw','height','ppSessionNonce','verification\x20code','paypal\x20account','pp-auto-controller','button,\x20label,\x20[role=\x27radio\x27],\x20[role=\x27button\x27],\x20div','154zxjhLd','mouse','getPrototypeOf','split','you\x20allow\x20your\x20developer','pp-success-num','body','action','pp-copy-rep-btn','developer','location','1000476AwQzzy','offsetParent','SHA-256','closest','keydown','HMAC','set','Add\x20User\x20not\x20found','slice','none','width','refreshCountLeft','runtime','input[type=\x27radio\x27],\x20input[type=\x27checkbox\x27],\x20button','Daily\x20license\x20expired','#btnNext','password','[role=\x27dialog\x27]','button[aria-label*=\x27close\x27\x20i],\x20button[aria-label*=\x27cancel\x27\x20i]','string','click','pp-send-btn','56HpFXcV','text','indexOf','map','No\x20mails\x20in\x20list!','padStart','then','subtle','two-factor','createElement','Bearer\x20','#f59e0b','ppLicenseKey','call','submit','getExtension','(None)','from','6780cHoHEC','waitingForManual2FA','span:empty,\x20div:empty','DOMContentLoaded','platform','UNMASKED_RENDERER_WEBGL','addEventListener','sb_publishable_wNkfRMpWvrDvWV6AHgRvRw_ZZipSp-f','next','pp-ctrl-status','application/json','https://www.paypal.com/businessmanage/users/','isArray','keyup','instant','security\x20code','Play','1595mphvXs','Invite\x20button\x20not\x20enabled','#38bdf8','inviteLoopActive','delete','input[maxlength=\x271\x27],\x20input[type=\x27tel\x27],\x20input[type=\x27text\x27]','now','getContext','find','loading','div','has','importKey','getAttribute','dispatchEvent','focus','center','input[type=\x27checkbox\x27]','webgl','tel','undefined','add','inviteQueue','filter','automationPaused','ppTotpSecret','color','trim','prototype','setUint32','Sent!\x20Left:\x20','getElementById','add\x20user','Inviting:\x20','getParameter','left','#082f49','message','2950750lGGSxQ','parse','clientY','192PiWZnI','Blocked:\x20Key\x20belongs\x20to\x20another\x20PC','textContent','ppBoundPcId','auto','86397daiCKv','163436LoKUpb','#0f172a','authenticator\x20app','https://hskkzifamtgoogdtkjic.supabase.co','floor','valid','POST','isNaN','\x0a\x0aBack\x20Mails:\x0a','WEBGL_debug_renderer_info','href','6958764MhEEoH','\x0a\x20\x20\x20\x20position:\x20fixed;\x0a\x20\x20\x20\x20bottom:\x2020px;\x0a\x20\x20\x20\x20right:\x2020px;\x0a\x20\x20\x20\x20z-index:\x20999999;\x0a\x20\x20\x20\x20background:\x20#0f172a;\x0a\x20\x20\x20\x20color:\x20#f8fafc;\x0a\x20\x20\x20\x20border:\x201px\x20solid\x20#334155;\x0a\x20\x20\x20\x20border-radius:\x2010px;\x0a\x20\x20\x20\x20padding:\x2012px\x2014px;\x0a\x20\x20\x20\x20box-shadow:\x200\x2010px\x2025px\x20rgba(0,\x200,\x200,\x200.35);\x0a\x20\x20\x20\x20font-family:\x20Arial,\x20sans-serif;\x0a\x20\x20\x20\x20font-size:\x2012px;\x0a\x20\x20\x20\x20min-width:\x20245px;\x0a\x20\x20\x20\x20user-select:\x20none;\x0a\x20\x20','json','innerHTML','labels','includes','display','digest','Status:\x20License\x20Required\x20/\x20Locked','getBoundingClientRect','catch','Status:\x20Idle','concat','style','querySelectorAll','pointerdown','#4ade80','#btnLogin','top','Verified\x20&\x20locked\x20to\x20this\x20PC','readOnly','aria-label','pp-ctrl-body','\x0a\x20\x20\x20\x20<div\x20id=\x22pp-ctrl-header\x22\x20style=\x22display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;cursor:move;\x22>\x0a\x20\x20\x20\x20\x20\x20<strong\x20style=\x22font-size:12px;color:#38bdf8;\x22>PayPal\x20Inviter\x20Control</strong>\x0a\x20\x20\x20\x20\x20\x20<button\x20id=\x22pp-min-btn\x22\x20title=\x22Minimize\x22\x20style=\x22background:none;border:none;color:#94a3b8;font-size:14px;cursor:pointer;padding:0\x204px;\x22>—</button>\x0a\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20<div\x20id=\x22pp-ctrl-body\x22>\x0a\x20\x20\x20\x20\x20\x20<div\x20id=\x22pp-ctrl-banner\x22\x20style=\x22display:none;background:#14532d;border:1px\x20solid\x20#22c55e;color:#bbf7d0;padding:6px\x208px;border-radius:6px;margin-bottom:8px;font-weight:bold;text-align:center;\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20Login\x20Success\x20—\x20Ready\x20to\x20send\x20mails\x0a\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20<div\x20id=\x22pp-ctrl-status\x22\x20style=\x22margin-bottom:5px;color:#cbd5e1;\x22>Status:\x20Idle</div>\x0a\x20\x20\x20\x20\x20\x20<div\x20id=\x22pp-ctrl-queue\x22\x20style=\x22margin-bottom:4px;color:#94a3b8;font-size:11px;\x22>Remaining:\x200</div>\x0a\x20\x20\x20\x20\x20\x20<div\x20id=\x22pp-ctrl-counts\x22\x20style=\x22margin-bottom:10px;font-size:11px;\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<span\x20style=\x22color:#4ade80;font-weight:bold;\x22>Success:\x20<span\x20id=\x22pp-success-num\x22>0</span></span>\x20|\x0a\x20\x20\x20\x20\x20\x20\x20\x20<span\x20style=\x22color:#f87171;font-weight:bold;\x22>Back:\x20<span\x20id=\x22pp-back-num\x22>0</span></span>\x0a\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20<div\x20style=\x22display:flex;gap:6px;margin-bottom:6px;\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<button\x20id=\x22pp-send-btn\x22\x20style=\x22flex:1;padding:7px\x208px;border:none;border-radius:6px;font-weight:bold;cursor:pointer;background:#22c55e;color:#052e16;\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20Send\x20Mails\x0a\x20\x20\x20\x20\x20\x20\x20\x20</button>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<button\x20id=\x22pp-pause-btn\x22\x20style=\x22flex:1;padding:7px\x208px;border:none;border-radius:6px;font-weight:bold;cursor:pointer;background:#f59e0b;color:#0f172a;\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20Pause\x0a\x20\x20\x20\x20\x20\x20\x20\x20</button>\x0a\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20<button\x20id=\x22pp-report-btn\x22\x20style=\x22width:100%;padding:6px\x208px;border:1px\x20solid\x20#475569;border-radius:6px;font-weight:bold;cursor:pointer;background:#1e293b;color:#e2e8f0;font-size:11px;\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20View\x20Success\x20&\x20Back\x20Report\x0a\x20\x20\x20\x20\x20\x20</button>\x0a\x20\x20\x20\x20\x20\x20<div\x20id=\x22pp-report-panel\x22\x20style=\x22display:none;margin-top:8px;background:#020617;border:1px\x20solid\x20#334155;border-radius:6px;padding:8px;max-height:220px;overflow-y:auto;\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20style=\x22color:#4ade80;font-weight:bold;margin-bottom:3px;font-size:11px;\x22>Success\x20Mails:</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<textarea\x20id=\x22pp-panel-success\x22\x20readonly\x20style=\x22width:100%;height:55px;background:#0f172a;color:#dcfce7;border:1px\x20solid\x20#1e293b;border-radius:4px;font-size:10px;box-sizing:border-box;margin-bottom:6px;\x22></textarea>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20style=\x22color:#f87171;font-weight:bold;margin-bottom:3px;font-size:11px;\x22>Back\x20Mails:</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<textarea\x20id=\x22pp-panel-back\x22\x20readonly\x20style=\x22width:100%;height:55px;background:#0f172a;color:#fee2e2;border:1px\x20solid\x20#1e293b;border-radius:4px;font-size:10px;box-sizing:border-box;margin-bottom:6px;\x22></textarea>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20style=\x22display:flex;gap:6px;\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<button\x20id=\x22pp-copy-rep-btn\x22\x20style=\x22flex:1;padding:5px;border:none;border-radius:4px;background:#0284c7;color:#fff;font-size:10px;font-weight:bold;cursor:pointer;\x22>Copy\x20Both</button>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<button\x20id=\x22pp-close-rep-btn\x22\x20style=\x22flex:1;padding:5px;border:none;border-radius:4px;background:#475569;color:#fff;font-size:10px;font-weight:bold;cursor:pointer;\x22>Close</button>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20</div>\x0a\x20\x20','placeholder','#email','Pause','hasOwnProperty','pc_','Continue\x20not\x20enabled','pp-close-rep-btn','License\x20Required\x20/\x20Locked','test','loginSuccessShown','storage','type','pp-panel-success','shouldAutoLogin','cssText','#password','button','16KrirCo','length','1668PSCRNA','mousedown','function','UNMASKED_VENDOR_WEBGL','pp-pause-btn','startsWith','innerText','pp-ctrl-queue','Status:\x20Sending\x20invites...','successMails','ppLicenseExpiresAt','ppLicenseValid','toString','onMessage','background','addListener','mouseup','ppPass','#f87171','email','encode','backMails','ppLicenseLastServerCheck','maxlength','local','ppEmail','ABCDEFGHIJKLMNOPQRSTUVWXYZ234567','stringify','disabled','checked','join','writeText'];a0_0x20eb=function(){return _0x6004dc;};return a0_0x20eb();}function isExtensionValid(){const _0x15a227=a0_0x46300f;try{return Boolean(typeof chrome!==_0x15a227(0x220)&&chrome[_0x15a227(0x1df)]&&chrome[_0x15a227(0x1df)]['id']&&chrome['storage']&&chrome[_0x15a227(0x268)][_0x15a227(0x198)]);}catch(_0x5f358b){return![];}}function cleanupInvalidContext(){loginTimer&&(clearInterval(loginTimer),loginTimer=null),isLoopRunning=![],isPaused=![];}async function safeStorageGet(_0x34ec86){const _0x4f2775=a0_0x46300f;if(!isExtensionValid())return cleanupInvalidContext(),null;try{return await chrome['storage'][_0x4f2775(0x198)]['get'](_0x34ec86);}catch(_0x1408e5){return cleanupInvalidContext(),null;}}async function safeStorageSet(_0x1db1e5){const _0x256b35=a0_0x46300f;if(!isExtensionValid())return cleanupInvalidContext(),![];try{return await chrome[_0x256b35(0x268)][_0x256b35(0x198)][_0x256b35(0x1d9)](_0x1db1e5),!![];}catch(_0x49bbe7){return cleanupInvalidContext(),![];}}function getGpuRendererSignal(){const _0x530362=a0_0x46300f;try{const _0x4b076f=document[_0x530362(0x1f2)](_0x530362(0x1a8)),_0x69044=_0x4b076f[_0x530362(0x213)](_0x530362(0x21e))||_0x4b076f[_0x530362(0x213)]('experimental-webgl');if(!_0x69044)return'';const _0x4b4b2e=_0x69044[_0x530362(0x1f8)](_0x530362(0x244));if(!_0x4b4b2e)return _0x69044[_0x530362(0x22e)](_0x69044['RENDERER'])||'';return''['concat'](_0x69044[_0x530362(0x22e)](_0x4b4b2e[_0x530362(0x274)])||'','~')[_0x530362(0x252)](_0x69044[_0x530362(0x22e)](_0x4b4b2e[_0x530362(0x200)])||'');}catch(_0x4144f3){return'';}}async function getPcFingerprintId(){const _0x4ee504=a0_0x46300f,_0x240d39=[navigator[_0x4ee504(0x1ff)]||'',String(navigator['hardwareConcurrency']||''),String(navigator[_0x4ee504(0x1b0)]||''),''['concat'](screen[_0x4ee504(0x1dd)],'x')[_0x4ee504(0x252)](screen[_0x4ee504(0x1c2)],'x')[_0x4ee504(0x252)](screen['colorDepth']),Intl['DateTimeFormat']()['resolvedOptions']()['timeZone']||'',getGpuRendererSignal()][_0x4ee504(0x19e)]('||'),_0x2865a1=new TextEncoder(),_0x1cb83d=await crypto[_0x4ee504(0x1f0)][_0x4ee504(0x24d)](_0x4ee504(0x1d5),_0x2865a1[_0x4ee504(0x194)](_0x240d39)),_0x31101d=Array[_0x4ee504(0x1fa)](new Uint8Array(_0x1cb83d))[_0x4ee504(0x1ec)](_0x25a727=>_0x25a727['toString'](0x10)[_0x4ee504(0x1ee)](0x2,'0'))[_0x4ee504(0x19e)]('')[_0x4ee504(0x1db)](0x0,0x1c),_0x4b110f=_0x4ee504(0x262)[_0x4ee504(0x252)](_0x31101d);return await safeStorageSet({'ppDeviceId':_0x4b110f}),_0x4b110f;}async function verifyLicenseOnline(_0x274e96){const _0x393532=a0_0x46300f,_0x196861=(_0x274e96||'')[_0x393532(0x227)]()['toUpperCase']();if(!_0x196861)return![];const _0x5a5afd=await getPcFingerprintId();try{const _0x4155ba=await fetch(''[_0x393532(0x252)](SUPABASE_URL,_0x393532(0x1a4)),{'method':_0x393532(0x241),'headers':{'Content-Type':_0x393532(0x205),'apikey':SUPABASE_PUBLISHABLE_KEY,'Authorization':_0x393532(0x1f3)[_0x393532(0x252)](SUPABASE_PUBLISHABLE_KEY)},'body':JSON[_0x393532(0x19b)]({'p_license_key':_0x196861,'p_device_id':_0x5a5afd})});if(!_0x4155ba['ok'])return![];const _0x18c156=await _0x4155ba[_0x393532(0x248)](),_0x31f4c8=Boolean(_0x18c156&&_0x18c156[_0x393532(0x240)]),_0xb33cb6=_0x18c156&&_0x18c156['expires_at']||'',_0x406a3a=_0x18c156&&_0x18c156['bound_machine_id']||'',_0x37001b=_0x18c156&&_0x18c156[_0x393532(0x231)]||(_0x31f4c8?_0x393532(0x259):'Invalid\x20license');if(!_0x31f4c8||_0x406a3a&&_0x406a3a!==_0x5a5afd)return await safeStorageSet({'ppLicenseValid':![],'ppLicenseMessage':_0x406a3a&&_0x406a3a!==_0x5a5afd?_0x393532(0x236):_0x37001b,'shouldAutoLogin':![],'inviteLoopActive':![]}),![];return await safeStorageSet({'ppLicenseValid':!![],'ppLicenseExpiresAt':_0xb33cb6,'ppBoundPcId':_0x5a5afd,'ppLicenseMessage':_0x37001b,'ppLicenseLastServerCheck':Date['now']()}),!![];}catch(_0x3a29ee){return![];}}async function hasValidLicense(){const _0x434c9b=a0_0x46300f,_0x1e073c=await safeStorageGet(['ppLicenseKey','ppLicenseValid','ppLicenseExpiresAt',_0x434c9b(0x238),_0x434c9b(0x1c3),_0x434c9b(0x196)]);if(!_0x1e073c||!_0x1e073c['ppLicenseValid']||!_0x1e073c[_0x434c9b(0x1f5)]||!_0x1e073c[_0x434c9b(0x1c3)])return![];const _0x11dab6=await getPcFingerprintId();if(!_0x1e073c[_0x434c9b(0x238)]||_0x1e073c[_0x434c9b(0x238)]!==_0x11dab6)return await safeStorageSet({'ppLicenseValid':![],'ppLicenseMessage':_0x434c9b(0x236),'shouldAutoLogin':![],'inviteLoopActive':![]}),![];if(_0x1e073c[_0x434c9b(0x27b)]){const _0x4b4b9e=Date[_0x434c9b(0x233)](_0x1e073c['ppLicenseExpiresAt']);if(!Number[_0x434c9b(0x242)](_0x4b4b9e)&&Date[_0x434c9b(0x212)]()>_0x4b4b9e)return await safeStorageSet({'ppLicenseValid':![],'ppLicenseMessage':_0x434c9b(0x1e1),'shouldAutoLogin':![],'inviteLoopActive':![]}),![];}const _0x185e2c=Number(_0x1e073c[_0x434c9b(0x196)]||0x0);if(Date['now']()-_0x185e2c>0x3c*0x3e8)return await verifyLicenseOnline(_0x1e073c[_0x434c9b(0x1f5)]);return!![];}function sleep(_0x1791ad){return new Promise(_0x4af22d=>setTimeout(_0x4af22d,_0x1791ad));}async function waitIfPaused(){while(isPaused&&isExtensionValid()){await updateControlWidgetUI(),await sleep(0x78);}}function setNativeValue(_0x156870,_0x242085){const _0x34ff25=a0_0x46300f,_0x1550b1=Object[_0x34ff25(0x1aa)](_0x156870,'value')?.[_0x34ff25(0x1d9)],_0x28b71a=Object[_0x34ff25(0x1ca)](_0x156870),_0x4be5dd=Object[_0x34ff25(0x1ca)](_0x28b71a)[_0x34ff25(0x261)](_0x34ff25(0x1b6))?Object[_0x34ff25(0x1aa)](_0x28b71a,_0x34ff25(0x1b6))?.[_0x34ff25(0x1d9)]:null;if(_0x4be5dd&&_0x1550b1!==_0x4be5dd)_0x4be5dd[_0x34ff25(0x1f6)](_0x156870,_0x242085);else _0x1550b1?_0x1550b1[_0x34ff25(0x1f6)](_0x156870,_0x242085):_0x156870[_0x34ff25(0x1b6)]=_0x242085;_0x156870[_0x34ff25(0x21a)](new Event(_0x34ff25(0x1a9),{'bubbles':!![]})),_0x156870[_0x34ff25(0x21a)](new Event(_0x34ff25(0x1b3),{'bubbles':!![]}));}function simulateRealClick(_0x240854){const _0x27ef1d=a0_0x46300f;if(!_0x240854)return;_0x240854['scrollIntoView']({'block':_0x27ef1d(0x21c),'behavior':_0x27ef1d(0x209)});const _0x2b8f52=_0x240854[_0x27ef1d(0x24f)](),_0x495d04=_0x2b8f52[_0x27ef1d(0x22f)]+Math['min'](Math['max'](_0x2b8f52[_0x27ef1d(0x1dd)]/0x2,0x4),0x18),_0x32ebc0=_0x2b8f52[_0x27ef1d(0x258)]+_0x2b8f52[_0x27ef1d(0x1c2)]/0x2,_0x527dc6={'bubbles':!![],'cancelable':!![],'view':window,'clientX':_0x495d04,'clientY':_0x32ebc0};_0x240854[_0x27ef1d(0x21a)](new PointerEvent(_0x27ef1d(0x255),{..._0x527dc6,'pointerId':0x1,'pointerType':_0x27ef1d(0x1c9)})),_0x240854[_0x27ef1d(0x21a)](new MouseEvent('mousedown',_0x527dc6)),_0x240854[_0x27ef1d(0x21a)](new PointerEvent(_0x27ef1d(0x1bf),{..._0x527dc6,'pointerId':0x1,'pointerType':'mouse'})),_0x240854[_0x27ef1d(0x21a)](new MouseEvent('mouseup',_0x527dc6)),_0x240854[_0x27ef1d(0x21a)](new MouseEvent(_0x27ef1d(0x1e7),_0x527dc6)),typeof _0x240854[_0x27ef1d(0x1e7)]===_0x27ef1d(0x273)&&_0x240854[_0x27ef1d(0x1e7)]();}function base32ToBytes(_0xd037b4){const _0x4a17d2=a0_0x46300f,_0x45c5ec=_0x4a17d2(0x19a),_0xb3367f=(_0xd037b4||'')['toUpperCase']()[_0x4a17d2(0x1c0)](/[^A-Z2-7]/g,'');let _0x5f1b14='';for(let _0x5b73b8=0x0;_0x5b73b8<_0xb3367f['length'];_0x5b73b8++){const _0x22a0ce=_0x45c5ec[_0x4a17d2(0x1eb)](_0xb3367f[_0x5b73b8]);if(_0x22a0ce===-0x1)continue;_0x5f1b14+=_0x22a0ce[_0x4a17d2(0x27d)](0x2)[_0x4a17d2(0x1ee)](0x5,'0');}const _0x1be74f=new Uint8Array(Math[_0x4a17d2(0x23f)](_0x5f1b14[_0x4a17d2(0x270)]/0x8));for(let _0x4a5353=0x0;_0x4a5353<_0x1be74f[_0x4a17d2(0x270)];_0x4a5353++){_0x1be74f[_0x4a5353]=parseInt(_0x5f1b14[_0x4a17d2(0x1db)](_0x4a5353*0x8,_0x4a5353*0x8+0x8),0x2);}return _0x1be74f;}async function generateTotpCode(_0x101946,_0x4eb713=0x1e,_0x2d4dc9=0x6){const _0x20f3d6=a0_0x46300f,_0x52344d=base32ToBytes(_0x101946);if(!_0x52344d[_0x20f3d6(0x270)])return'';const _0x7878da=Math['floor'](Date[_0x20f3d6(0x212)]()/0x3e8),_0xe640a4=Math['floor'](_0x7878da/_0x4eb713),_0x493206=new ArrayBuffer(0x8),_0x29b3ab=new DataView(_0x493206);_0x29b3ab[_0x20f3d6(0x229)](0x0,Math[_0x20f3d6(0x23f)](_0xe640a4/0x100000000),![]),_0x29b3ab[_0x20f3d6(0x229)](0x4,_0xe640a4>>>0x0,![]);const _0x1a986f=await crypto[_0x20f3d6(0x1f0)][_0x20f3d6(0x218)]('raw',_0x52344d,{'name':_0x20f3d6(0x1d8),'hash':'SHA-1'},![],[_0x20f3d6(0x1a5)]),_0x594b6e=await crypto[_0x20f3d6(0x1f0)][_0x20f3d6(0x1a5)]('HMAC',_0x1a986f,_0x493206),_0x545f93=new Uint8Array(_0x594b6e),_0x3de37b=_0x545f93[_0x545f93[_0x20f3d6(0x270)]-0x1]&0xf,_0x11f3d4=(_0x545f93[_0x3de37b]&0x7f)<<0x18|(_0x545f93[_0x3de37b+0x1]&0xff)<<0x10|(_0x545f93[_0x3de37b+0x2]&0xff)<<0x8|_0x545f93[_0x3de37b+0x3]&0xff,_0x414245=_0x11f3d4%Math[_0x20f3d6(0x1bd)](0xa,_0x2d4dc9);return String(_0x414245)[_0x20f3d6(0x1ee)](_0x2d4dc9,'0');}function findTwoFactorInputs(){const _0x2dfdc8=a0_0x46300f;return Array[_0x2dfdc8(0x1fa)](document[_0x2dfdc8(0x254)]('input'))[_0x2dfdc8(0x223)](_0x4b4951=>{const _0x253a5a=_0x2dfdc8,_0x483715=(_0x4b4951['type']||_0x253a5a(0x1ea))['toLowerCase']();return!_0x4b4951[_0x253a5a(0x19c)]&&!_0x4b4951[_0x253a5a(0x25a)]&&_0x4b4951[_0x253a5a(0x1d4)]!==null&&['text',_0x253a5a(0x21f),'number',_0x253a5a(0x1e3)][_0x253a5a(0x24b)](_0x483715);});}function a0_0x4c15(_0x5551a0,_0x4d0b8d){_0x5551a0=_0x5551a0-0x190;const _0x20eb16=a0_0x20eb();let _0x4c151a=_0x20eb16[_0x5551a0];return _0x4c151a;}function findTwoFactorSubmitButton(){const _0x307adf=a0_0x46300f,_0x48b5f7=document[_0x307adf(0x1b2)](_0x307adf(0x1e4))||document[_0x307adf(0x1ce)],_0xa4040c=Array[_0x307adf(0x1fa)](_0x48b5f7['querySelectorAll'](_0x307adf(0x26e)));return _0xa4040c['find'](_0x5b21b9=>{const _0x1b256b=_0x307adf;if(_0x5b21b9[_0x1b256b(0x19c)]||_0x5b21b9[_0x1b256b(0x1d4)]===null)return![];const _0x577fa5=(_0x5b21b9[_0x1b256b(0x277)]||_0x5b21b9[_0x1b256b(0x237)]||'')['trim']()['toLowerCase']();return _0x577fa5['includes'](_0x1b256b(0x1f7))||_0x577fa5[_0x1b256b(0x24b)](_0x1b256b(0x1b9))||_0x577fa5['includes'](_0x1b256b(0x1a2))||_0x577fa5[_0x1b256b(0x24b)]('confirm')||_0x577fa5[_0x1b256b(0x24b)](_0x1b256b(0x203))||_0x577fa5[_0x1b256b(0x24b)]('log\x20in');});}async function tryAutoFillTwoFactor(_0x1435c2){const _0x3ca169=a0_0x46300f;if(!_0x1435c2||_0x1435c2['length']<0x8)return![];const _0x20041c=await generateTotpCode(_0x1435c2);if(!_0x20041c)return![];const _0x2aad2f=findTwoFactorInputs(),_0xba21df=_0x2aad2f[_0x3ca169(0x223)](_0x5760c8=>_0x5760c8['maxLength']===0x1||_0x5760c8[_0x3ca169(0x219)](_0x3ca169(0x197))==='1');if(_0xba21df[_0x3ca169(0x270)]>=0x6)for(let _0x43a8e4=0x0;_0x43a8e4<0x6;_0x43a8e4++){const _0x2e241f=_0xba21df[_0x43a8e4];_0x2e241f[_0x3ca169(0x21b)](),_0x2e241f[_0x3ca169(0x1b6)]='',_0x2e241f[_0x3ca169(0x21a)](new KeyboardEvent(_0x3ca169(0x1d7),{'key':_0x20041c[_0x43a8e4],'bubbles':!![]})),setNativeValue(_0x2e241f,_0x20041c[_0x43a8e4]),_0x2e241f[_0x3ca169(0x21a)](new KeyboardEvent(_0x3ca169(0x208),{'key':_0x20041c[_0x43a8e4],'bubbles':!![]})),await sleep(0x32);}else{if(_0x2aad2f['length']>0x0)_0x2aad2f[0x0][_0x3ca169(0x21b)](),setNativeValue(_0x2aad2f[0x0],_0x20041c);else return![];}const _0x1d0e07=findTwoFactorSubmitButton();return _0x1d0e07&&setTimeout(()=>simulateRealClick(_0x1d0e07),0xfa),!![];}async function recordSuccessMail(_0x5154b6){const _0x27331f=a0_0x46300f,_0x62bf93=await safeStorageGet([_0x27331f(0x27a),_0x27331f(0x195)]);if(!_0x62bf93)return;const _0x3fd782=new Set(Array[_0x27331f(0x207)](_0x62bf93[_0x27331f(0x27a)])?_0x62bf93[_0x27331f(0x27a)]:[]),_0x12c40f=new Set(Array[_0x27331f(0x207)](_0x62bf93[_0x27331f(0x195)])?_0x62bf93[_0x27331f(0x195)]:[]);_0x3fd782[_0x27331f(0x221)](_0x5154b6),_0x12c40f[_0x27331f(0x210)](_0x5154b6),await safeStorageSet({'successMails':[..._0x3fd782],'backMails':[..._0x12c40f]});}async function recordBackMail(_0x452549){const _0x122b18=a0_0x46300f,_0xe87ffc=await safeStorageGet([_0x122b18(0x27a),_0x122b18(0x195)]);if(!_0xe87ffc)return;const _0x3b979f=Array['isArray'](_0xe87ffc[_0x122b18(0x27a)])?_0xe87ffc[_0x122b18(0x27a)]:[];if(_0x3b979f[_0x122b18(0x24b)](_0x452549))return;const _0x3855fd=new Set(Array[_0x122b18(0x207)](_0xe87ffc[_0x122b18(0x195)])?_0xe87ffc[_0x122b18(0x195)]:[]);_0x3855fd[_0x122b18(0x221)](_0x452549),await safeStorageSet({'backMails':[..._0x3855fd]});}async function removeSentEmailFromStorage(_0x4cd3e6){const _0x237b2e=a0_0x46300f,_0x15d250=await safeStorageGet([_0x237b2e(0x222),_0x237b2e(0x1c1)]);if(!_0x15d250)return[];const _0x52aeed=Array['isArray'](_0x15d250['inviteQueue'])?_0x15d250[_0x237b2e(0x222)]:[],_0x541478=_0x52aeed[_0x237b2e(0x223)](_0x184d46=>_0x184d46['toLowerCase']()!==String(_0x4cd3e6)[_0x237b2e(0x1a3)]()),_0x2f82cd=new Set(_0x541478[_0x237b2e(0x1ec)](_0x6239b8=>_0x6239b8['toLowerCase']()));let _0x47794a='';if(typeof _0x15d250['ppInviteEmailsRaw']===_0x237b2e(0x1e6)&&_0x15d250[_0x237b2e(0x1c1)]['trim']()['length']>0x0){const _0x4b623d=_0x15d250[_0x237b2e(0x1c1)]['split'](/\r?\n/),_0x331df6=_0x4b623d[_0x237b2e(0x223)](_0x13b141=>{const _0x333e9f=_0x237b2e,_0x65cbd=_0x13b141[_0x333e9f(0x227)]()[_0x333e9f(0x1a3)]();if(!_0x65cbd)return![];const _0x4785ea=_0x65cbd[_0x333e9f(0x1cb)](/[\s,;]+/)['filter'](Boolean),_0x1c46b0=_0x4785ea[_0x333e9f(0x1ad)](_0x4880f1=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/[_0x333e9f(0x266)](_0x4880f1));if(!_0x1c46b0)return!![];return _0x4785ea['some'](_0x5b92a0=>_0x2f82cd[_0x333e9f(0x217)](_0x5b92a0));});_0x47794a=_0x331df6['join']('\x0a');}else _0x47794a=_0x541478['join']('\x0a');return await safeStorageSet({'inviteQueue':_0x541478,'ppInviteEmailsRaw':_0x47794a}),_0x541478;}function isTwoFactorScreen(){const _0xd06793=a0_0x46300f,_0x5c3aa7=(document[_0xd06793(0x1ce)][_0xd06793(0x277)]||'')[_0xd06793(0x1a3)](),_0x1fd7b3=_0x5c3aa7[_0xd06793(0x24b)](_0xd06793(0x23d))||_0x5c3aa7[_0xd06793(0x24b)](_0xd06793(0x1c4))||_0x5c3aa7[_0xd06793(0x24b)](_0xd06793(0x20a))||_0x5c3aa7['includes'](_0xd06793(0x1f1)),_0x15d8ec=findTwoFactorInputs(),_0x378b0b=_0x15d8ec['filter'](_0x2003d8=>_0x2003d8[_0xd06793(0x1b4)]===0x1||_0x2003d8['getAttribute'](_0xd06793(0x197))==='1');return _0x1fd7b3||_0x378b0b[_0xd06793(0x270)]>=0x4;}function findAddUserButton(){const _0x1317b4=a0_0x46300f,_0x307de4=Array[_0x1317b4(0x1fa)](document['querySelectorAll'](_0x1317b4(0x1bb)));return _0x307de4[_0x1317b4(0x214)](_0x43e0c4=>{const _0xee04d9=_0x1317b4;if(_0x43e0c4[_0xee04d9(0x19c)]||_0x43e0c4['offsetParent']===null)return![];const _0x3d698b=(_0x43e0c4['innerText']||_0x43e0c4[_0xee04d9(0x237)]||'')['trim']()[_0xee04d9(0x1a3)]();return _0x3d698b===_0xee04d9(0x22c);});}function isLoggedInUsersPage(){const _0x243d55=a0_0x46300f,_0x597990=window[_0x243d55(0x1d2)][_0x243d55(0x245)][_0x243d55(0x276)](TARGET_USERS_URL),_0x244b20=Boolean(document[_0x243d55(0x1b2)](_0x243d55(0x25f))||document[_0x243d55(0x1b2)](_0x243d55(0x26d))),_0x336a7e=Boolean(findAddUserButton());return _0x597990&&!_0x244b20&&!isTwoFactorScreen()&&_0x336a7e;}function findDeveloperClickableTarget(){const _0x5adfca=a0_0x46300f,_0xad6c79=document[_0x5adfca(0x1b2)](_0x5adfca(0x1e4))||document[_0x5adfca(0x1ce)],_0xfc2249=Array['from'](_0xad6c79[_0x5adfca(0x254)](_0x5adfca(0x1c7)))[_0x5adfca(0x223)](_0x462245=>{const _0x3eb9c3=_0x5adfca;if(_0x462245[_0x3eb9c3(0x1d4)]===null)return![];const _0x71072d=(_0x462245[_0x3eb9c3(0x277)]||'')['trim']()[_0x3eb9c3(0x1a3)]();if(!_0x71072d[_0x3eb9c3(0x24b)]('developer'))return![];if(_0x71072d[_0x3eb9c3(0x24b)](_0x3eb9c3(0x1be)))return![];return _0x71072d[_0x3eb9c3(0x270)]>=0x9&&_0x71072d['length']<=0xf0;}),_0xca54bc=_0xfc2249[_0x5adfca(0x214)](_0x2848ad=>{const _0x10c4c5=_0x5adfca,_0x3c22ca=(_0x2848ad[_0x10c4c5(0x277)]||'')['toLowerCase']();return _0x3c22ca[_0x10c4c5(0x24b)](_0x10c4c5(0x1d1))&&_0x3c22ca[_0x10c4c5(0x24b)]('paypal\x20apis')&&_0x3c22ca['length']<0xdc;})||_0xfc2249[0x0];if(!_0xca54bc)return null;const _0x45e045=_0xca54bc['querySelector'](_0x5adfca(0x1e0));return _0x45e045||_0xca54bc;}function findContinueButton(){const _0x448afb=a0_0x46300f,_0x22d0aa=document[_0x448afb(0x1b2)](_0x448afb(0x1e4))||document['body'],_0x5674e7=Array[_0x448afb(0x1fa)](_0x22d0aa[_0x448afb(0x254)](_0x448afb(0x26e)));return _0x5674e7[_0x448afb(0x214)](_0x3935f8=>{const _0x5ccad2=_0x448afb;if(_0x3935f8[_0x5ccad2(0x1d4)]===null)return![];const _0x130f8a=(_0x3935f8[_0x5ccad2(0x277)]||_0x3935f8[_0x5ccad2(0x237)]||'')[_0x5ccad2(0x227)]()[_0x5ccad2(0x1a3)]();return _0x130f8a===_0x5ccad2(0x1a2);});}function findEmailInputInInviteModal(){const _0x2bc22e=a0_0x46300f,_0x1b4cdb=document['querySelector'](_0x2bc22e(0x1e4))||document['body'],_0x57eeb4=Array[_0x2bc22e(0x1fa)](_0x1b4cdb[_0x2bc22e(0x254)](_0x2bc22e(0x1a9)));return _0x57eeb4[_0x2bc22e(0x214)](_0x2d5fbd=>{const _0x14cb05=_0x2bc22e;if(_0x2d5fbd[_0x14cb05(0x19c)]||_0x2d5fbd[_0x14cb05(0x25a)]||_0x2d5fbd[_0x14cb05(0x1d4)]===null)return![];const _0x51b54e=(_0x2d5fbd[_0x14cb05(0x219)](_0x14cb05(0x25e))||'')[_0x14cb05(0x1a3)](),_0x1be222=(_0x2d5fbd[_0x14cb05(0x219)](_0x14cb05(0x25b))||'')[_0x14cb05(0x1a3)](),_0x3d3d36=(_0x2d5fbd['labels']&&_0x2d5fbd[_0x14cb05(0x24a)][0x0]?_0x2d5fbd[_0x14cb05(0x24a)][0x0][_0x14cb05(0x277)]:'')[_0x14cb05(0x1a3)](),_0x157eb2=(_0x2d5fbd[_0x14cb05(0x269)]||_0x14cb05(0x1ea))['toLowerCase']();return _0x157eb2==='email'||_0x51b54e[_0x14cb05(0x24b)](_0x14cb05(0x193))||_0x1be222[_0x14cb05(0x24b)](_0x14cb05(0x193))||_0x3d3d36['includes'](_0x14cb05(0x193));});}function findPermissionCheckboxContext(){const _0x1a1e4d=a0_0x46300f,_0x6ce8c0=document[_0x1a1e4d(0x1b2)](_0x1a1e4d(0x1e4))||document[_0x1a1e4d(0x1ce)],_0x4b1828=Array[_0x1a1e4d(0x1fa)](_0x6ce8c0[_0x1a1e4d(0x254)](_0x1a1e4d(0x1af))),_0x55991f=_0x4b1828['find'](_0x109b6e=>{const _0x5df51c=_0x1a1e4d,_0x171899=(_0x109b6e[_0x5df51c(0x277)]||'')[_0x5df51c(0x1a3)]();return _0x171899['includes'](_0x5df51c(0x1cc))&&_0x171899[_0x5df51c(0x24b)](_0x5df51c(0x1c5))&&_0x171899['length']<0x104;});if(_0x55991f){const _0x54c4a6=_0x55991f['closest'](_0x1a1e4d(0x1ba))||_0x55991f[_0x1a1e4d(0x1b5)]||_0x55991f,_0x1201e7=_0x54c4a6[_0x1a1e4d(0x1b2)]('input[type=\x27checkbox\x27]')||_0x6ce8c0['querySelector'](_0x1a1e4d(0x21d)),_0x39b9f5=_0x54c4a6[_0x1a1e4d(0x1b2)]('[role=\x27checkbox\x27]')||_0x54c4a6[_0x1a1e4d(0x1b2)](_0x1a1e4d(0x1fd))||_0x54c4a6;return{'checkboxInput':_0x1201e7,'visualBox':_0x39b9f5,'rowContainer':_0x54c4a6};}const _0x4a48e9=_0x6ce8c0[_0x1a1e4d(0x1b2)]('input[type=\x27checkbox\x27]');if(_0x4a48e9){const _0x796c4=_0x4a48e9[_0x1a1e4d(0x1d6)](_0x1a1e4d(0x1ba))||_0x4a48e9[_0x1a1e4d(0x1b5)];return{'checkboxInput':_0x4a48e9,'visualBox':_0x796c4||_0x4a48e9,'rowContainer':_0x796c4||_0x4a48e9};}return null;}async function checkDeveloperPermissionBox(){const _0x20a370=a0_0x46300f;for(let _0x4bd2d1=0x0;_0x4bd2d1<0x19;_0x4bd2d1++){await waitIfPaused();const _0x2910ac=findPermissionCheckboxContext();if(!_0x2910ac){await sleep(0x64);continue;}const {checkboxInput:_0x300a8b,visualBox:_0x5896db}=_0x2910ac;if(_0x300a8b&&_0x300a8b['checked'])return!![];_0x5896db&&(simulateRealClick(_0x5896db),await sleep(0x5a));if(_0x300a8b&&!_0x300a8b[_0x20a370(0x19d)]){try{_0x300a8b['click']();}catch(_0x2d36f3){}await sleep(0x50);}if(_0x300a8b&&!_0x300a8b['checked']){const _0x1bb64f=Object[_0x20a370(0x1aa)](HTMLInputElement[_0x20a370(0x228)],_0x20a370(0x19d))?.[_0x20a370(0x1d9)];_0x1bb64f&&(_0x1bb64f[_0x20a370(0x1f6)](_0x300a8b,!![]),_0x300a8b[_0x20a370(0x21a)](new Event(_0x20a370(0x1a9),{'bubbles':!![]})),_0x300a8b[_0x20a370(0x21a)](new Event(_0x20a370(0x1b3),{'bubbles':!![]})));}if(!_0x300a8b||_0x300a8b[_0x20a370(0x19d)])return!![];await sleep(0x64);}return![];}function findInviteButton(){const _0x6c7cef=a0_0x46300f,_0x4596d0=document['querySelector'](_0x6c7cef(0x1e4))||document[_0x6c7cef(0x1ce)],_0x5177d4=Array[_0x6c7cef(0x1fa)](_0x4596d0[_0x6c7cef(0x254)](_0x6c7cef(0x26e)));return _0x5177d4[_0x6c7cef(0x214)](_0x291b3=>{const _0x223803=_0x6c7cef;if(_0x291b3[_0x223803(0x1d4)]===null)return![];const _0x1dff3b=(_0x291b3['innerText']||_0x291b3[_0x223803(0x237)]||'')[_0x223803(0x227)]()[_0x223803(0x1a3)]();return _0x1dff3b==='invite';});}function findDoneButtonAfterInvite(){const _0x56736a=a0_0x46300f,_0x28cc12=document['querySelector'](_0x56736a(0x1e4))||document[_0x56736a(0x1ce)],_0x12e561=Array[_0x56736a(0x1fa)](_0x28cc12['querySelectorAll'](_0x56736a(0x26e)));return _0x12e561[_0x56736a(0x214)](_0x4e1f75=>{const _0x47d77e=_0x56736a;if(_0x4e1f75[_0x47d77e(0x19c)]||_0x4e1f75[_0x47d77e(0x1d4)]===null)return![];const _0x1df35e=(_0x4e1f75['innerText']||_0x4e1f75[_0x47d77e(0x237)]||'')['trim']()[_0x47d77e(0x1a3)]();return _0x1df35e==='done'||_0x1df35e==='ok';});}function closeOpenModalIfAny(){const _0x497480=a0_0x46300f,_0x22ab74=document[_0x497480(0x1b2)](_0x497480(0x1e4));if(!_0x22ab74)return;const _0x35a7f7=_0x22ab74[_0x497480(0x1b2)](_0x497480(0x1e5));_0x35a7f7&&simulateRealClick(_0x35a7f7);}function createControlWidget(){const _0x55de4d=a0_0x46300f;if(!isExtensionValid())return;if(document[_0x55de4d(0x22b)](_0x55de4d(0x1c6)))return;const _0x37a7f4=document[_0x55de4d(0x1f2)](_0x55de4d(0x216));_0x37a7f4['id']=_0x55de4d(0x1c6),_0x37a7f4[_0x55de4d(0x253)][_0x55de4d(0x26c)]=_0x55de4d(0x247),_0x37a7f4[_0x55de4d(0x249)]=_0x55de4d(0x25d),document['body']['appendChild'](_0x37a7f4);const _0x963b11=document['getElementById'](_0x55de4d(0x1ac));let _0x453494=![],_0x1ee68e=0x0,_0x231292=0x0;_0x963b11['addEventListener'](_0x55de4d(0x272),_0x210484=>{const _0x20de71=_0x55de4d;if(_0x210484['target']['id']==='pp-min-btn')return;_0x453494=!![];const _0x47a1ae=_0x37a7f4['getBoundingClientRect']();_0x1ee68e=_0x210484['clientX']-_0x47a1ae['left'],_0x231292=_0x210484[_0x20de71(0x234)]-_0x47a1ae[_0x20de71(0x258)],_0x37a7f4['style']['right']=_0x20de71(0x239),_0x37a7f4[_0x20de71(0x253)][_0x20de71(0x1bc)]=_0x20de71(0x239),_0x37a7f4[_0x20de71(0x253)][_0x20de71(0x22f)]=''['concat'](_0x47a1ae[_0x20de71(0x22f)],'px'),_0x37a7f4[_0x20de71(0x253)][_0x20de71(0x258)]=''[_0x20de71(0x252)](_0x47a1ae[_0x20de71(0x258)],'px');}),document[_0x55de4d(0x201)]('mousemove',_0x55eeb1=>{const _0x20f59f=_0x55de4d;if(!_0x453494)return;_0x37a7f4[_0x20f59f(0x253)]['left']=''[_0x20f59f(0x252)](_0x55eeb1[_0x20f59f(0x1a7)]-_0x1ee68e,'px'),_0x37a7f4[_0x20f59f(0x253)]['top']=''[_0x20f59f(0x252)](_0x55eeb1[_0x20f59f(0x234)]-_0x231292,'px');}),document[_0x55de4d(0x201)](_0x55de4d(0x190),()=>{_0x453494=![];}),document[_0x55de4d(0x22b)]('pp-min-btn')[_0x55de4d(0x201)](_0x55de4d(0x1e7),()=>{const _0x150876=_0x55de4d,_0x1e9b78=document[_0x150876(0x22b)](_0x150876(0x25c));_0x1e9b78[_0x150876(0x253)]['display']=_0x1e9b78[_0x150876(0x253)]['display']===_0x150876(0x1dc)?_0x150876(0x1b8):_0x150876(0x1dc);}),document[_0x55de4d(0x22b)](_0x55de4d(0x1e8))[_0x55de4d(0x201)](_0x55de4d(0x1e7),async()=>{const _0x297a98=_0x55de4d;if(!await hasValidLicense()){await updateControlWidgetUI('License\x20Required\x20/\x20Locked');return;}const _0x3203c7=await safeStorageGet(['inviteQueue']);if(!_0x3203c7)return;const _0x12be7f=Array[_0x297a98(0x207)](_0x3203c7[_0x297a98(0x222)])?_0x3203c7[_0x297a98(0x222)]:[];if(_0x12be7f['length']===0x0){await updateControlWidgetUI(_0x297a98(0x1ed));return;}isPaused=![],isLoginSuccess=![],await safeStorageSet({'inviteLoopActive':!![],'automationPaused':![],'loginSuccessShown':![]}),await updateControlWidgetUI(),runInviteLoop();}),document[_0x55de4d(0x22b)]('pp-pause-btn')[_0x55de4d(0x201)]('click',async()=>{const _0x46e940=_0x55de4d;if(!await hasValidLicense()){await updateControlWidgetUI(_0x46e940(0x265));return;}isPaused=!isPaused,await safeStorageSet({'automationPaused':isPaused}),await updateControlWidgetUI();if(!isPaused&&!isLoopRunning){const _0x494265=await safeStorageGet([_0x46e940(0x20f),_0x46e940(0x222)]);if(!_0x494265)return;const _0x2ac237=Boolean(_0x494265[_0x46e940(0x20f)]),_0x35a9aa=Array[_0x46e940(0x207)](_0x494265[_0x46e940(0x222)])?_0x494265['inviteQueue']:[];_0x2ac237&&_0x35a9aa[_0x46e940(0x270)]>0x0&&runInviteLoop();}}),document[_0x55de4d(0x22b)](_0x55de4d(0x1b1))[_0x55de4d(0x201)](_0x55de4d(0x1e7),async()=>{const _0x396a5b=_0x55de4d;if(!await hasValidLicense()){await updateControlWidgetUI('License\x20Required\x20/\x20Locked');return;}const _0x576c38=document[_0x396a5b(0x22b)]('pp-report-panel'),_0x531c89=_0x576c38[_0x396a5b(0x253)][_0x396a5b(0x24c)]===_0x396a5b(0x1b8);_0x576c38[_0x396a5b(0x253)]['display']=_0x531c89?'none':'block',!_0x531c89&&await populateReportPanel();}),document[_0x55de4d(0x22b)](_0x55de4d(0x264))[_0x55de4d(0x201)]('click',()=>{const _0x9ed23b=_0x55de4d;document['getElementById'](_0x9ed23b(0x1b7))[_0x9ed23b(0x253)][_0x9ed23b(0x24c)]=_0x9ed23b(0x1dc);}),document[_0x55de4d(0x22b)](_0x55de4d(0x1d0))[_0x55de4d(0x201)](_0x55de4d(0x1e7),()=>{const _0x1bc195=_0x55de4d,_0x42d977=document[_0x1bc195(0x22b)](_0x1bc195(0x26a))?.[_0x1bc195(0x1b6)]||'',_0x41a328=document[_0x1bc195(0x22b)]('pp-panel-back')?.[_0x1bc195(0x1b6)]||'',_0x1ece43='Success\x20Mails:\x0a'[_0x1bc195(0x252)](_0x42d977||'(None)',_0x1bc195(0x243))[_0x1bc195(0x252)](_0x41a328||_0x1bc195(0x1f9));navigator['clipboard']?.[_0x1bc195(0x19f)](_0x1ece43)[_0x1bc195(0x250)](()=>{});}),updateControlWidgetUI();}async function populateReportPanel(){const _0x481ccd=a0_0x46300f;if(!isExtensionValid()){cleanupInvalidContext();return;}const _0xbce174=document[_0x481ccd(0x22b)]('pp-panel-success'),_0x59032=document[_0x481ccd(0x22b)]('pp-panel-back');if(!_0xbce174||!_0x59032)return;const _0x2c7867=await safeStorageGet([_0x481ccd(0x27a),_0x481ccd(0x195)]);if(!_0x2c7867)return;const _0x38fee5=Array[_0x481ccd(0x207)](_0x2c7867['successMails'])?_0x2c7867[_0x481ccd(0x27a)]:[],_0x3eff5c=Array[_0x481ccd(0x207)](_0x2c7867[_0x481ccd(0x195)])?_0x2c7867[_0x481ccd(0x195)]:[];_0xbce174[_0x481ccd(0x1b6)]=_0x38fee5['join']('\x0a'),_0x59032[_0x481ccd(0x1b6)]=_0x3eff5c[_0x481ccd(0x19e)]('\x0a');}async function updateControlWidgetUI(_0x2f4bde=''){const _0x4540e8=a0_0x46300f;if(!isExtensionValid()){cleanupInvalidContext();return;}const _0x5f251b=document[_0x4540e8(0x22b)](_0x4540e8(0x204)),_0x21d408=document[_0x4540e8(0x22b)](_0x4540e8(0x278)),_0x1eb879=document[_0x4540e8(0x22b)](_0x4540e8(0x275)),_0x2b07a5=document[_0x4540e8(0x22b)](_0x4540e8(0x1ab)),_0x534992=document[_0x4540e8(0x22b)](_0x4540e8(0x1cd)),_0x24828b=document[_0x4540e8(0x22b)](_0x4540e8(0x1a6));if(!_0x5f251b||!_0x21d408||!_0x1eb879)return;const _0x3716d7=await safeStorageGet([_0x4540e8(0x222),_0x4540e8(0x27a),'backMails',_0x4540e8(0x27c)]);if(!_0x3716d7)return;const _0x4a8dbf=Array[_0x4540e8(0x207)](_0x3716d7[_0x4540e8(0x222)])?_0x3716d7[_0x4540e8(0x222)]:[],_0x37b901=Array[_0x4540e8(0x207)](_0x3716d7[_0x4540e8(0x27a)])?_0x3716d7[_0x4540e8(0x27a)]:[],_0x39b393=Array[_0x4540e8(0x207)](_0x3716d7[_0x4540e8(0x195)])?_0x3716d7[_0x4540e8(0x195)]:[],_0x489e84=Boolean(_0x3716d7['ppLicenseValid']);_0x21d408[_0x4540e8(0x237)]='Remaining:\x20'[_0x4540e8(0x252)](_0x4a8dbf['length']);if(_0x534992)_0x534992[_0x4540e8(0x237)]=_0x37b901['length'];if(_0x24828b)_0x24828b[_0x4540e8(0x237)]=_0x39b393['length'];const _0x4f3d50=document[_0x4540e8(0x22b)]('pp-report-panel');_0x4f3d50&&_0x4f3d50[_0x4540e8(0x253)]['display']===_0x4540e8(0x1b8)&&await populateReportPanel();_0x2b07a5&&(_0x2b07a5[_0x4540e8(0x253)][_0x4540e8(0x24c)]=_0x489e84&&isLoginSuccess&&!isLoopRunning?_0x4540e8(0x1b8):'none');if(!_0x489e84){_0x5f251b[_0x4540e8(0x237)]=_0x4540e8(0x24e),_0x5f251b[_0x4540e8(0x253)][_0x4540e8(0x226)]=_0x4540e8(0x192);return;}if(_0x2f4bde){_0x5f251b[_0x4540e8(0x237)]=_0x4540e8(0x1a0)['concat'](_0x2f4bde),_0x5f251b['style'][_0x4540e8(0x226)]='#f87171';return;}if(isPaused)_0x5f251b[_0x4540e8(0x237)]='Status:\x20Paused',_0x5f251b['style'][_0x4540e8(0x226)]='#fbbf24',_0x1eb879[_0x4540e8(0x237)]=_0x4540e8(0x20b),_0x1eb879[_0x4540e8(0x253)]['background']=_0x4540e8(0x20e),_0x1eb879['style'][_0x4540e8(0x226)]=_0x4540e8(0x230);else{if(isLoopRunning)_0x5f251b[_0x4540e8(0x237)]=_0x4540e8(0x279),_0x5f251b[_0x4540e8(0x253)][_0x4540e8(0x226)]=_0x4540e8(0x256),_0x1eb879[_0x4540e8(0x237)]=_0x4540e8(0x260),_0x1eb879[_0x4540e8(0x253)][_0x4540e8(0x27f)]=_0x4540e8(0x1f4),_0x1eb879[_0x4540e8(0x253)][_0x4540e8(0x226)]=_0x4540e8(0x23c);else isLoginSuccess?(_0x5f251b[_0x4540e8(0x237)]='Status:\x20Login\x20Success\x20(Click\x20Send\x20Mails)',_0x5f251b[_0x4540e8(0x253)][_0x4540e8(0x226)]=_0x4540e8(0x256),_0x1eb879[_0x4540e8(0x237)]=_0x4540e8(0x260),_0x1eb879['style'][_0x4540e8(0x27f)]='#f59e0b',_0x1eb879[_0x4540e8(0x253)][_0x4540e8(0x226)]='#0f172a'):(_0x5f251b[_0x4540e8(0x237)]=_0x4540e8(0x251),_0x5f251b[_0x4540e8(0x253)][_0x4540e8(0x226)]=_0x4540e8(0x1ae),_0x1eb879[_0x4540e8(0x237)]='Pause',_0x1eb879[_0x4540e8(0x253)][_0x4540e8(0x27f)]=_0x4540e8(0x1f4),_0x1eb879[_0x4540e8(0x253)]['color']=_0x4540e8(0x23c));}}async function runInviteLoop(){const _0x2963cb=a0_0x46300f;if(!isExtensionValid()){cleanupInvalidContext();return;}if(!await hasValidLicense()){await updateControlWidgetUI(_0x2963cb(0x265));return;}if(isLoopRunning)return;isLoopRunning=!![],isLoginSuccess=![],await updateControlWidgetUI();try{for(let _0x234120=0x0;_0x234120<0x3c;_0x234120++){if(!isExtensionValid())return;if(!await hasValidLicense())return;await waitIfPaused();if(findAddUserButton())break;await sleep(0x96);}while(isExtensionValid()){if(!await hasValidLicense()){await updateControlWidgetUI(_0x2963cb(0x265));break;}await waitIfPaused();const _0x408a22=await safeStorageGet(['inviteQueue',_0x2963cb(0x20f)]);if(!_0x408a22)break;const _0x46d30f=Array[_0x2963cb(0x207)](_0x408a22[_0x2963cb(0x222)])?_0x408a22[_0x2963cb(0x222)]:[],_0x5a277f=Boolean(_0x408a22['inviteLoopActive']);if(!_0x5a277f||_0x46d30f[_0x2963cb(0x270)]===0x0)break;const _0x47fdf9=_0x46d30f[0x0];let _0x21ea92=![];const _0x171c38=document[_0x2963cb(0x22b)](_0x2963cb(0x204));_0x171c38&&!isPaused&&(_0x171c38[_0x2963cb(0x237)]=_0x2963cb(0x22d)[_0x2963cb(0x252)](_0x47fdf9),_0x171c38['style']['color']='#4ade80');try{await waitIfPaused();let _0x2bbcac=null;for(let _0xf124e1=0x0;_0xf124e1<0x3c;_0xf124e1++){if(!isExtensionValid())return;await waitIfPaused(),_0x2bbcac=findAddUserButton();if(_0x2bbcac)break;await sleep(0x96);}if(!_0x2bbcac)throw new Error(_0x2963cb(0x1da));simulateRealClick(_0x2bbcac),await sleep(0x12c),await waitIfPaused();let _0x5a52be=null;for(let _0x53db5e=0x0;_0x53db5e<0x3c;_0x53db5e++){if(!isExtensionValid())return;await waitIfPaused(),_0x5a52be=findDeveloperClickableTarget();if(_0x5a52be)break;await sleep(0x78);}if(!_0x5a52be)throw new Error('Developer\x20not\x20found');for(let _0x46d689=0x0;_0x46d689<0x3;_0x46d689++){if(!isExtensionValid())return;await waitIfPaused();const _0x149233=findDeveloperClickableTarget()||_0x5a52be;simulateRealClick(_0x149233),await sleep(0x8c);const _0x34e4b1=findContinueButton();if(_0x34e4b1&&!_0x34e4b1[_0x2963cb(0x19c)])break;}await waitIfPaused();let _0x3171d7=null;for(let _0x3b07ac=0x0;_0x3b07ac<0x3c;_0x3b07ac++){if(!isExtensionValid())return;await waitIfPaused();const _0x5105f2=findContinueButton();if(_0x5105f2&&!_0x5105f2[_0x2963cb(0x19c)]){_0x3171d7=_0x5105f2;break;}await sleep(0x78);}if(!_0x3171d7)throw new Error(_0x2963cb(0x263));simulateRealClick(_0x3171d7),await sleep(0x15e),await waitIfPaused();let _0xb556f2=null;for(let _0xdc97c1=0x0;_0xdc97c1<0x3c;_0xdc97c1++){if(!isExtensionValid())return;await waitIfPaused(),_0xb556f2=findEmailInputInInviteModal();if(_0xb556f2)break;await sleep(0x78);}if(!_0xb556f2)throw new Error('Email\x20input\x20not\x20found');_0xb556f2['focus'](),setNativeValue(_0xb556f2,_0x47fdf9),await sleep(0xa0),await checkDeveloperPermissionBox(),await sleep(0x8c),await waitIfPaused();let _0x1d506f=null;for(let _0x2344b6=0x0;_0x2344b6<0x3c;_0x2344b6++){if(!isExtensionValid())return;await waitIfPaused();const _0x21d928=findInviteButton();if(_0x21d928&&!_0x21d928[_0x2963cb(0x19c)]){_0x1d506f=_0x21d928;break;}await sleep(0x78);}if(!_0x1d506f)throw new Error(_0x2963cb(0x20d));simulateRealClick(_0x1d506f),await waitIfPaused();let _0x469032=null;for(let _0x4bccdb=0x0;_0x4bccdb<0x50;_0x4bccdb++){if(!isExtensionValid())return;await waitIfPaused(),_0x469032=findDoneButtonAfterInvite();if(_0x469032)break;await sleep(0x96);}_0x469032?(simulateRealClick(_0x469032),_0x21ea92=!![],await recordSuccessMail(_0x47fdf9),await sleep(0x118)):(await recordBackMail(_0x47fdf9),closeOpenModalIfAny(),await sleep(0x12c));}catch(_0x417197){await recordBackMail(_0x47fdf9),closeOpenModalIfAny(),await sleep(0xfa);}if(!isExtensionValid())return;const _0x57b67c=await removeSentEmailFromStorage(_0x47fdf9);!_0x21ea92&&await recordBackMail(_0x47fdf9);const _0x44c32b=document[_0x2963cb(0x22b)](_0x2963cb(0x204));_0x44c32b&&!isPaused&&(_0x44c32b[_0x2963cb(0x237)]=_0x2963cb(0x22a)['concat'](_0x57b67c[_0x2963cb(0x270)]),_0x44c32b['style'][_0x2963cb(0x226)]=_0x2963cb(0x256)),await updateControlWidgetUI(),await sleep(0xdc);}}finally{isLoopRunning=![],await safeStorageSet({'inviteLoopActive':![]}),await updateControlWidgetUI();}}isExtensionValid()&&chrome[a0_0x46300f(0x1df)]?.[a0_0x46300f(0x27e)]&&chrome[a0_0x46300f(0x1df)][a0_0x46300f(0x27e)][a0_0x46300f(0x280)](_0x27a6d5=>{const _0x5696eb=a0_0x46300f;if(!isExtensionValid()){cleanupInvalidContext();return;}_0x27a6d5[_0x5696eb(0x1cf)]==='runInviteNow'&&hasValidLicense()[_0x5696eb(0x1ef)](_0x2dec24=>{const _0x3cae3a=_0x5696eb;if(!_0x2dec24){updateControlWidgetUI(_0x3cae3a(0x265));return;}isPaused=![],isLoginSuccess=![],safeStorageSet({'inviteLoopActive':!![],'automationPaused':![],'loginSuccessShown':![]})[_0x3cae3a(0x1ef)](()=>{updateControlWidgetUI(),runInviteLoop();});});});isExtensionValid()&&(document['readyState']===a0_0x46300f(0x215)?document[a0_0x46300f(0x201)](a0_0x46300f(0x1fe),createControlWidget):createControlWidget(),safeStorageGet(['ppEmail',a0_0x46300f(0x191),a0_0x46300f(0x225),'shouldAutoLogin','waitingForManual2FA',a0_0x46300f(0x1de),a0_0x46300f(0x20f),'inviteQueue',a0_0x46300f(0x224),a0_0x46300f(0x267)])['then'](async _0x3019d3=>{const _0xb44c45=a0_0x46300f;if(!_0x3019d3||!isExtensionValid())return;isPaused=Boolean(_0x3019d3['automationPaused']),isLoginSuccess=Boolean(_0x3019d3[_0xb44c45(0x267)]),createControlWidget(),await updateControlWidgetUI();const _0x4f839d=await hasValidLicense();if(!_0x4f839d){await updateControlWidgetUI(_0xb44c45(0x265));return;}const _0x477378=Number(_0x3019d3['refreshCountLeft']||0x0),_0x3f955c=Boolean(_0x3019d3['inviteLoopActive'])&&!isPaused&&Array['isArray'](_0x3019d3[_0xb44c45(0x222)])&&_0x3019d3[_0xb44c45(0x222)][_0xb44c45(0x270)]>0x0;_0x3f955c&&isLoggedInUsersPage()&&setTimeout(()=>runInviteLoop(),0x190);if(!_0x3019d3[_0xb44c45(0x26b)]&&!_0x3019d3[_0xb44c45(0x1fc)]&&_0x477378<=0x0)return;let _0x38d360=![],_0x3369de=![],_0x4edb8b=![],_0x4ca4c9=![],_0x468729=![];loginTimer=setInterval(async()=>{const _0x27f92d=_0xb44c45;if(!isExtensionValid()){cleanupInvalidContext();return;}if(!await hasValidLicense()){await updateControlWidgetUI('License\x20Required\x20/\x20Locked');return;}createControlWidget();if(isPaused){await updateControlWidgetUI();return;}if(isLoggedInUsersPage()){if(_0x477378>0x0&&!_0x4ca4c9){_0x4ca4c9=!![],clearInterval(loginTimer);const _0x529c0f=_0x477378-0x1,_0x36200c=_0x529c0f<=0x0;await safeStorageSet({'shouldAutoLogin':![],'waitingForManual2FA':![],'refreshCountLeft':_0x529c0f,'loginSuccessShown':_0x36200c}),setTimeout(()=>{const _0x354128=a0_0x4c15;window[_0x354128(0x1d2)][_0x354128(0x1a1)]();},0x1c2);}else _0x477378<=0x0&&(isLoginSuccess=!![],await safeStorageSet({'shouldAutoLogin':![],'waitingForManual2FA':![],'refreshCountLeft':0x0,'loginSuccessShown':!![]}),clearInterval(loginTimer),await updateControlWidgetUI());return;}if(isTwoFactorScreen()){if(!_0x468729&&_0x3019d3['ppTotpSecret']){_0x468729=!![],await safeStorageSet({'shouldAutoLogin':![],'waitingForManual2FA':![]}),await tryAutoFillTwoFactor(_0x3019d3[_0x27f92d(0x225)]);return;}!_0x3019d3[_0x27f92d(0x1fc)]&&await safeStorageSet({'shouldAutoLogin':![],'waitingForManual2FA':!![]});if(!_0x4edb8b){const _0x23f510=document[_0x27f92d(0x1b2)](_0x27f92d(0x211));_0x23f510&&_0x23f510[_0x27f92d(0x1d4)]!==null&&(_0x23f510[_0x27f92d(0x21b)](),_0x4edb8b=!![]);}return;}if(_0x3019d3[_0x27f92d(0x26b)]){const _0x3c542a=document[_0x27f92d(0x1b2)](_0x27f92d(0x25f)),_0x1cc35e=document[_0x27f92d(0x1b2)](_0x27f92d(0x1e2));_0x3019d3[_0x27f92d(0x199)]&&_0x3c542a&&!_0x38d360&&_0x3c542a[_0x27f92d(0x1d4)]!==null&&(setNativeValue(_0x3c542a,_0x3019d3[_0x27f92d(0x199)]),_0x38d360=!![],_0x1cc35e&&!_0x1cc35e[_0x27f92d(0x19c)]&&setTimeout(()=>_0x1cc35e[_0x27f92d(0x1e7)](),0xb4));const _0x425178=document[_0x27f92d(0x1b2)](_0x27f92d(0x26d)),_0x376f24=document['querySelector'](_0x27f92d(0x257));_0x3019d3[_0x27f92d(0x191)]&&_0x425178&&!_0x3369de&&_0x425178['offsetParent']!==null&&(setNativeValue(_0x425178,_0x3019d3[_0x27f92d(0x191)]),_0x3369de=!![],_0x376f24&&!_0x376f24[_0x27f92d(0x19c)]&&setTimeout(()=>_0x376f24['click'](),0xc8));}},0xfa),setTimeout(()=>{if(loginTimer)clearInterval(loginTimer);},0x2bf20);}));
+const TARGET_USERS_URL = "https://www.paypal.com/businessmanage/users/";
+const SUPABASE_URL = "https://hskkzifamtgoogdtkjic.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY =
+  "sb_publishable_wNkfRMpWvrDvWV6AHgRvRw_ZZipSp-f";
+
+let isPaused = false;
+let isLoopRunning = false;
+let isLoginSuccess = false;
+let loginTimer = null;
+let manualWatcherRunning = false;
+let lastTypedInviteEmail = "";
+
+function isExtensionValid() {
+  try {
+    return Boolean(
+      typeof chrome !== "undefined" &&
+      chrome.runtime &&
+      chrome.runtime.id &&
+      chrome.storage &&
+      chrome.storage.local,
+    );
+  } catch (_) {
+    return false;
+  }
+}
+
+function cleanupInvalidContext() {
+  if (loginTimer) {
+    clearInterval(loginTimer);
+    loginTimer = null;
+  }
+  isLoopRunning = false;
+  isPaused = false;
+  manualWatcherRunning = false;
+}
+
+async function safeStorageGet(keys) {
+  if (!isExtensionValid()) {
+    cleanupInvalidContext();
+    return null;
+  }
+  try {
+    return await chrome.storage.local.get(keys);
+  } catch (_) {
+    cleanupInvalidContext();
+    return null;
+  }
+}
+
+async function safeStorageSet(obj) {
+  if (!isExtensionValid()) {
+    cleanupInvalidContext();
+    return false;
+  }
+  try {
+    await chrome.storage.local.set(obj);
+    return true;
+  } catch (_) {
+    cleanupInvalidContext();
+    return false;
+  }
+}
+
+function getGpuRendererSignal() {
+  try {
+    const canvas = document.createElement("canvas");
+    const gl =
+      canvas.getContext("webgl") || canvas.getContext("experimental-webgl");
+    if (!gl) return "";
+    const debugInfo = gl.getExtension("WEBGL_debug_renderer_info");
+    if (!debugInfo) return gl.getParameter(gl.RENDERER) || "";
+    return `${gl.getParameter(debugInfo.UNMASKED_VENDOR_WEBGL) || ""}~${gl.getParameter(debugInfo.UNMASKED_RENDERER_WEBGL) || ""}`;
+  } catch (_) {
+    return "";
+  }
+}
+
+async function getPcFingerprintId() {
+  const rawSignals = [
+    navigator.platform || "",
+    String(navigator.hardwareConcurrency || ""),
+    String(navigator.deviceMemory || ""),
+    `${screen.width}x${screen.height}x${screen.colorDepth}`,
+    Intl.DateTimeFormat().resolvedOptions().timeZone || "",
+    getGpuRendererSignal(),
+  ].join("||");
+
+  const encoder = new TextEncoder();
+  const digest = await crypto.subtle.digest(
+    "SHA-256",
+    encoder.encode(rawSignals),
+  );
+  const hex = Array.from(new Uint8Array(digest))
+    .map((b) => b.toString(16).padStart(2, "0"))
+    .join("")
+    .slice(0, 28);
+
+  const pcId = `pc_${hex}`;
+  await safeStorageSet({ ppDeviceId: pcId });
+  return pcId;
+}
+
+async function verifyLicenseOnline(licenseKey) {
+  const cleanKey = (licenseKey || "").trim().toUpperCase();
+  if (!cleanKey) return false;
+
+  const pcId = await getPcFingerprintId();
+  try {
+    const res = await fetch(
+      `${SUPABASE_URL}/rest/v1/rpc/verify_daily_license`,
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          apikey: SUPABASE_PUBLISHABLE_KEY,
+          Authorization: `Bearer ${SUPABASE_PUBLISHABLE_KEY}`,
+        },
+        body: JSON.stringify({
+          p_license_key: cleanKey,
+          p_device_id: pcId,
+        }),
+      },
+    );
+
+    if (!res.ok) return false;
+    const result = await res.json();
+    const isValid = Boolean(result && result.valid);
+    const expiresAt = (result && result.expires_at) || "";
+    const boundPc = (result && result.bound_machine_id) || "";
+    const message =
+      (result && result.message) ||
+      (isValid ? "Verified & locked to this PC" : "Invalid license");
+
+    if (!isValid || (boundPc && boundPc !== pcId)) {
+      await safeStorageSet({
+        ppLicenseValid: false,
+        ppLicenseMessage:
+          boundPc && boundPc !== pcId
+            ? "Blocked: Key belongs to another PC"
+            : message,
+        shouldAutoLogin: false,
+        inviteLoopActive: false,
+      });
+      return false;
+    }
+
+    await safeStorageSet({
+      ppLicenseValid: true,
+      ppLicenseExpiresAt: expiresAt,
+      ppBoundPcId: pcId,
+      ppLicenseMessage: message,
+      ppLicenseLastServerCheck: Date.now(),
+    });
+
+    return true;
+  } catch (_) {
+    return false;
+  }
+}
+
+async function hasValidLicense() {
+  const data = await safeStorageGet([
+    "ppLicenseKey",
+    "ppLicenseValid",
+    "ppLicenseExpiresAt",
+    "ppBoundPcId",
+    "ppSessionNonce",
+    "ppLicenseLastServerCheck",
+  ]);
+  if (
+    !data ||
+    !data.ppLicenseValid ||
+    !data.ppLicenseKey ||
+    !data.ppSessionNonce
+  ) {
+    return false;
+  }
+
+  const currentPc = await getPcFingerprintId();
+  if (!data.ppBoundPcId || data.ppBoundPcId !== currentPc) {
+    await safeStorageSet({
+      ppLicenseValid: false,
+      ppLicenseMessage: "Blocked: Key belongs to another PC",
+      shouldAutoLogin: false,
+      inviteLoopActive: false,
+    });
+    return false;
+  }
+
+  if (data.ppLicenseExpiresAt) {
+    const expTime = Date.parse(data.ppLicenseExpiresAt);
+    if (!Number.isNaN(expTime) && Date.now() > expTime) {
+      await safeStorageSet({
+        ppLicenseValid: false,
+        ppLicenseMessage: "Daily license expired",
+        shouldAutoLogin: false,
+        inviteLoopActive: false,
+      });
+      return false;
+    }
+  }
+
+  const lastCheck = Number(data.ppLicenseLastServerCheck || 0);
+  if (Date.now() - lastCheck > 60 * 1000) {
+    return await verifyLicenseOnline(data.ppLicenseKey);
+  }
+
+  return true;
+}
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function setNativeValue(element, value) {
+  const valueSetter = Object.getOwnPropertyDescriptor(element, "value")?.set;
+  const prototype = Object.getPrototypeOf(element);
+  const prototypeValueSetter = Object.getPrototypeOf(prototype).hasOwnProperty(
+    "value",
+  )
+    ? Object.getPrototypeOf(prototype, "value")?.set
+    : null;
+
+  if (prototypeValueSetter && valueSetter !== prototypeValueSetter) {
+    prototypeValueSetter.call(element, value);
+  } else if (valueSetter) {
+    valueSetter.call(element, value);
+  } else {
+    element.value = value;
+  }
+
+  element.dispatchEvent(new Event("input", { bubbles: true }));
+  element.dispatchEvent(new Event("change", { bubbles: true }));
+}
+
+function simulateRealClick(el) {
+  if (!el) return;
+  el.scrollIntoView({ block: "center", behavior: "instant" });
+  const rect = el.getBoundingClientRect();
+  const clientX = rect.left + Math.min(Math.max(rect.width / 2, 4), 24);
+  const clientY = rect.top + rect.height / 2;
+
+  const eventInit = {
+    bubbles: true,
+    cancelable: true,
+    view: window,
+    clientX,
+    clientY,
+  };
+
+  el.dispatchEvent(
+    new PointerEvent("pointerdown", {
+      ...eventInit,
+      pointerId: 1,
+      pointerType: "mouse",
+    }),
+  );
+  el.dispatchEvent(new MouseEvent("mousedown", eventInit));
+  el.dispatchEvent(
+    new PointerEvent("pointerup", {
+      ...eventInit,
+      pointerId: 1,
+      pointerType: "mouse",
+    }),
+  );
+  el.dispatchEvent(new MouseEvent("mouseup", eventInit));
+  el.dispatchEvent(new MouseEvent("click", eventInit));
+  if (typeof el.click === "function") {
+    el.click();
+  }
+}
+
+// ---------------- TOTP 2FA Auto-Fill ----------------
+function base32ToBytes(base32) {
+  const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567";
+  const clean = (base32 || "").toUpperCase().replace(/[^A-Z2-7]/g, "");
+  let bits = "";
+  for (let i = 0; i < clean.length; i++) {
+    const val = alphabet.indexOf(clean[i]);
+    if (val === -1) continue;
+    bits += val.toString(2).padStart(5, "0");
+  }
+  const bytes = new Uint8Array(Math.floor(bits.length / 8));
+  for (let i = 0; i < bytes.length; i++) {
+    bytes[i] = parseInt(bits.slice(i * 8, i * 8 + 8), 2);
+  }
+  return bytes;
+}
+
+async function generateTotpCode(secret, period = 30, digits = 6) {
+  const keyBytes = base32ToBytes(secret);
+  if (!keyBytes.length) return "";
+
+  const epochSeconds = Math.floor(Date.now() / 1000);
+  const counter = Math.floor(epochSeconds / period);
+  const counterBuffer = new ArrayBuffer(8);
+  const view = new DataView(counterBuffer);
+  view.setUint32(0, Math.floor(counter / 0x100000000), false);
+  view.setUint32(4, counter >>> 0, false);
+
+  const cryptoKey = await crypto.subtle.importKey(
+    "raw",
+    keyBytes,
+    { name: "HMAC", hash: "SHA-1" },
+    false,
+    ["sign"],
+  );
+  const hmacBuffer = await crypto.subtle.sign("HMAC", cryptoKey, counterBuffer);
+  const hmac = new Uint8Array(hmacBuffer);
+
+  const offset = hmac[hmac.length - 1] & 0x0f;
+  const binary =
+    ((hmac[offset] & 0x7f) << 24) |
+    ((hmac[offset + 1] & 0xff) << 16) |
+    ((hmac[offset + 2] & 0xff) << 8) |
+    (hmac[offset + 3] & 0xff);
+
+  const otp = binary % Math.pow(10, digits);
+  return String(otp).padStart(digits, "0");
+}
+
+function findTwoFactorInputs() {
+  return Array.from(document.querySelectorAll("input")).filter((el) => {
+    const type = (el.type || "text").toLowerCase();
+    return (
+      !el.disabled &&
+      !el.readOnly &&
+      el.offsetParent !== null &&
+      ["text", "tel", "number", "password"].includes(type)
+    );
+  });
+}
+
+function findTwoFactorSubmitButton() {
+  const container = document.querySelector("[role='dialog']") || document.body;
+  const buttons = Array.from(container.querySelectorAll("button"));
+  return buttons.find((btn) => {
+    if (btn.disabled || btn.offsetParent === null) return false;
+    const txt = (btn.innerText || btn.textContent || "").trim().toLowerCase();
+    return (
+      txt.includes("submit") ||
+      txt.includes("verify") ||
+      txt.includes("continue") ||
+      txt.includes("confirm") ||
+      txt.includes("next") ||
+      txt.includes("log in")
+    );
+  });
+}
+
+async function tryAutoFillTwoFactor(secret) {
+  if (!secret || secret.length < 8) return false;
+  const code = await generateTotpCode(secret);
+  if (!code) return false;
+
+  const inputs = findTwoFactorInputs();
+  const singleBoxes = inputs.filter(
+    (el) => el.maxLength === 1 || el.getAttribute("maxlength") === "1",
+  );
+
+  if (singleBoxes.length >= 6) {
+    for (let i = 0; i < 6; i++) {
+      const box = singleBoxes[i];
+      box.focus();
+      box.value = "";
+      box.dispatchEvent(
+        new KeyboardEvent("keydown", { key: code[i], bubbles: true }),
+      );
+      setNativeValue(box, code[i]);
+      box.dispatchEvent(
+        new KeyboardEvent("keyup", { key: code[i], bubbles: true }),
+      );
+      await sleep(50);
+    }
+  } else if (inputs.length > 0) {
+    inputs[0].focus();
+    setNativeValue(inputs[0], code);
+  } else {
+    return false;
+  }
+
+  const submitBtn = findTwoFactorSubmitButton();
+  if (submitBtn) {
+    setTimeout(() => simulateRealClick(submitBtn), 250);
+  }
+  return true;
+}
+
+// ---------------- Success & Back Report Helpers ----------------
+async function recordSuccessMail(email) {
+  const clean = (email || "").trim().toLowerCase();
+  if (!clean) return;
+  const data = await safeStorageGet(["successMails", "backMails"]);
+  if (!data) return;
+  const successSet = new Set(
+    (Array.isArray(data.successMails) ? data.successMails : []).map((m) =>
+      m.toLowerCase(),
+    ),
+  );
+  const backSet = new Set(
+    (Array.isArray(data.backMails) ? data.backMails : []).map((m) =>
+      m.toLowerCase(),
+    ),
+  );
+  successSet.add(clean);
+  backSet.delete(clean);
+  await safeStorageSet({
+    successMails: [...successSet],
+    backMails: [...backSet],
+  });
+}
+
+async function recordBackMail(email) {
+  const clean = (email || "").trim().toLowerCase();
+  if (!clean) return;
+  const data = await safeStorageGet(["successMails", "backMails"]);
+  if (!data) return;
+  const successList = (
+    Array.isArray(data.successMails) ? data.successMails : []
+  ).map((m) => m.toLowerCase());
+  if (successList.includes(clean)) return;
+  const backSet = new Set(
+    (Array.isArray(data.backMails) ? data.backMails : []).map((m) =>
+      m.toLowerCase(),
+    ),
+  );
+  backSet.add(clean);
+  await safeStorageSet({
+    backMails: [...backSet],
+  });
+}
+
+async function removeSentEmailFromStorage(sentEmail) {
+  const state = await safeStorageGet(["inviteQueue", "ppInviteEmailsRaw"]);
+  if (!state) return [];
+  const currentQueue = Array.isArray(state.inviteQueue)
+    ? state.inviteQueue
+    : [];
+  const updatedQueue = currentQueue.filter(
+    (item) => item.toLowerCase() !== String(sentEmail).toLowerCase(),
+  );
+
+  const remainingSet = new Set(updatedQueue.map((m) => m.toLowerCase()));
+  let updatedRaw = "";
+
+  if (
+    typeof state.ppInviteEmailsRaw === "string" &&
+    state.ppInviteEmailsRaw.trim().length > 0
+  ) {
+    const lines = state.ppInviteEmailsRaw.split(/\r?\n/);
+    const keptLines = lines.filter((line) => {
+      const trimmed = line.trim().toLowerCase();
+      if (!trimmed) return false;
+      const tokens = trimmed.split(/[\s,;]+/).filter(Boolean);
+      const hasEmail = tokens.some((t) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(t));
+      if (!hasEmail) return true;
+      return tokens.some((t) => remainingSet.has(t));
+    });
+    updatedRaw = keptLines.join("\n");
+  } else {
+    updatedRaw = updatedQueue.join("\n");
+  }
+
+  await safeStorageSet({
+    inviteQueue: updatedQueue,
+    ppInviteEmailsRaw: updatedRaw,
+  });
+
+  return updatedQueue;
+}
+
+// ---------------- Page & Element Selectors ----------------
+function isTwoFactorScreen() {
+  const pageText = (document.body.innerText || "").toLowerCase();
+  const hasTwoFaHeading =
+    pageText.includes("authenticator app") ||
+    pageText.includes("verification code") ||
+    pageText.includes("security code") ||
+    pageText.includes("two-factor");
+
+  const inputs = findTwoFactorInputs();
+  const singleBoxes = inputs.filter(
+    (el) => el.maxLength === 1 || el.getAttribute("maxlength") === "1",
+  );
+  return hasTwoFaHeading || singleBoxes.length >= 4;
+}
+
+function findAddUserButton() {
+  const buttons = Array.from(document.querySelectorAll("button, a"));
+  return buttons.find((el) => {
+    if (el.disabled || el.offsetParent === null) return false;
+    const text = (el.innerText || el.textContent || "").trim().toLowerCase();
+    return text === "add user";
+  });
+}
+
+function isLoggedInUsersPage() {
+  const onUsersUrl = window.location.href.startsWith(TARGET_USERS_URL);
+  const hasAuthInputs = Boolean(
+    document.querySelector("#email") || document.querySelector("#password"),
+  );
+  const hasAddUserBtn = Boolean(findAddUserButton());
+  return onUsersUrl && !hasAuthInputs && !isTwoFactorScreen() && hasAddUserBtn;
+}
+
+function findDeveloperClickableTarget() {
+  const container = document.querySelector("[role='dialog']") || document.body;
+
+  const interactiveCandidates = Array.from(
+    container.querySelectorAll(
+      "button, label, [role='radio'], [role='button'], div",
+    ),
+  ).filter((el) => {
+    if (el.offsetParent === null) return false;
+    const txt = (el.innerText || "").trim().toLowerCase();
+    if (!txt.includes("developer")) return false;
+    if (txt.includes("other users")) return false;
+    return txt.length >= 9 && txt.length <= 240;
+  });
+
+  const card =
+    interactiveCandidates.find((el) => {
+      const txt = (el.innerText || "").toLowerCase();
+      return (
+        txt.includes("developer") &&
+        txt.includes("paypal apis") &&
+        txt.length < 220
+      );
+    }) || interactiveCandidates[0];
+
+  if (!card) return null;
+
+  const innerInputOrBtn = card.querySelector(
+    "input[type='radio'], input[type='checkbox'], button",
+  );
+  return innerInputOrBtn || card;
+}
+
+function findContinueButton() {
+  const container = document.querySelector("[role='dialog']") || document.body;
+  const buttons = Array.from(container.querySelectorAll("button"));
+  return buttons.find((btn) => {
+    if (btn.offsetParent === null) return false;
+    const txt = (btn.innerText || btn.textContent || "").trim().toLowerCase();
+    return txt === "continue";
+  });
+}
+
+function findEmailInputInInviteModal() {
+  const container = document.querySelector("[role='dialog']") || document.body;
+  const inputs = Array.from(container.querySelectorAll("input"));
+  return inputs.find((inp) => {
+    if (inp.disabled || inp.readOnly || inp.offsetParent === null) return false;
+    const placeholder = (inp.getAttribute("placeholder") || "").toLowerCase();
+    const ariaLabel = (inp.getAttribute("aria-label") || "").toLowerCase();
+    const labelText = (
+      inp.labels && inp.labels[0] ? inp.labels[0].innerText : ""
+    ).toLowerCase();
+    const type = (inp.type || "text").toLowerCase();
+    return (
+      type === "email" ||
+      placeholder.includes("email") ||
+      ariaLabel.includes("email") ||
+      labelText.includes("email")
+    );
+  });
+}
+
+function findDoneButtonAfterInvite() {
+  const buttons = Array.from(
+    document.querySelectorAll("button, [role='button']"),
+  );
+  return buttons.find((btn) => {
+    if (btn.disabled || btn.offsetParent === null) return false;
+    const txt = (btn.innerText || btn.textContent || "").trim().toLowerCase();
+    return txt === "done" || txt === "ok";
+  });
+}
+
+function isInvitationSentConfirmationVisible() {
+  const text = (document.body.innerText || "").toLowerCase();
+  return (
+    text.includes("we’ve emailed an invitation") ||
+    text.includes("we've emailed an invitation") ||
+    text.includes("emailed an invitation to your developer")
+  );
+}
+
+function closeOpenModalIfAny() {
+  const dialog = document.querySelector("[role='dialog']");
+  const closeBtn =
+    dialog?.querySelector(
+      "button[aria-label*='close' i], button[aria-label*='cancel' i]",
+    ) || document.querySelector("button[aria-label*='close' i]");
+  if (closeBtn) {
+    simulateRealClick(closeBtn);
+  }
+}
+
+async function reopenInviteDeveloperModal() {
+  if (!isExtensionValid()) return;
+  if (findEmailInputInInviteModal()) return;
+
+  for (let round = 0; round < 3; round++) {
+    if (!isExtensionValid()) return;
+    if (findEmailInputInInviteModal()) return;
+
+    const addUserBtn = findAddUserButton();
+    if (addUserBtn) {
+      simulateRealClick(addUserBtn);
+      await sleep(350);
+    }
+
+    for (let i = 0; i < 20; i++) {
+      if (!isExtensionValid()) return;
+      if (findEmailInputInInviteModal()) return;
+
+      const devTarget = findDeveloperClickableTarget();
+      if (devTarget) {
+        simulateRealClick(devTarget);
+        await sleep(160);
+      }
+
+      const contBtn = findContinueButton();
+      if (contBtn && !contBtn.disabled) {
+        simulateRealClick(contBtn);
+        await sleep(350);
+        if (findEmailInputInInviteModal()) return;
+      }
+
+      await sleep(140);
+    }
+  }
+}
+
+// ---------------- Auto Done + Auto Re-Open Modal After User Clicks Invite ----------------
+function attachManualInviteListeners() {
+  if (!isExtensionValid()) return;
+
+  document.addEventListener(
+    "input",
+    (e) => {
+      const target = e.target;
+      if (!target || target.tagName !== "INPUT") return;
+      const val = (target.value || "").trim();
+      if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
+        lastTypedInviteEmail = val.toLowerCase();
+      }
+    },
+    true,
+  );
+
+  document.addEventListener(
+    "click",
+    async (e) => {
+      if (!isExtensionValid() || isLoopRunning) return;
+      if (!(await hasValidLicense())) return;
+
+      const btn = e.target.closest("button, [role='button']");
+      if (!btn || btn.offsetParent === null) return;
+      const txt = (btn.innerText || btn.textContent || "").trim().toLowerCase();
+      if (txt !== "invite") return;
+
+      const emailInput = findEmailInputInInviteModal();
+      const typedFromInput = (emailInput?.value || "").trim().toLowerCase();
+      const targetEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(typedFromInput)
+        ? typedFromInput
+        : lastTypedInviteEmail;
+
+      if (!targetEmail || manualWatcherRunning) return;
+      manualWatcherRunning = true;
+
+      try {
+        await updateControlWidgetUI(`Waiting result: ${targetEmail}`);
+
+        let outcome = "back";
+        for (let i = 0; i < 80; i++) {
+          if (!isExtensionValid()) return;
+
+          const doneBtn = findDoneButtonAfterInvite();
+          if (doneBtn) {
+            simulateRealClick(doneBtn);
+            outcome = "success";
+            await sleep(220);
+            if (findDoneButtonAfterInvite()) {
+              simulateRealClick(findDoneButtonAfterInvite());
+            }
+            break;
+          }
+
+          if (isInvitationSentConfirmationVisible()) {
+            const lateDone = findDoneButtonAfterInvite();
+            if (lateDone) simulateRealClick(lateDone);
+            outcome = "success";
+            break;
+          }
+
+          const bodyText = (document.body.innerText || "").toLowerCase();
+          if (
+            bodyText.includes("something went wrong") ||
+            bodyText.includes("unable to invite") ||
+            bodyText.includes("invalid email") ||
+            bodyText.includes("already been invited")
+          ) {
+            outcome = "back";
+            break;
+          }
+
+          await sleep(160);
+        }
+
+        if (outcome === "success") {
+          await recordSuccessMail(targetEmail);
+        } else {
+          await recordBackMail(targetEmail);
+          closeOpenModalIfAny();
+        }
+
+        await removeSentEmailFromStorage(targetEmail);
+        lastTypedInviteEmail = "";
+
+        await sleep(350);
+        await updateControlWidgetUI("Re-opening Invite modal...");
+        await reopenInviteDeveloperModal();
+        await updateControlWidgetUI();
+      } finally {
+        manualWatcherRunning = false;
+      }
+    },
+    true,
+  );
+}
+
+// ---------------- Floating Control Window + Report Modal ----------------
+function createControlWidget() {
+  if (!isExtensionValid()) return;
+  if (document.getElementById("pp-auto-controller")) return;
+
+  const box = document.createElement("div");
+  box.id = "pp-auto-controller";
+  box.style.cssText = `
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999999;
+    background: #0f172a;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 12px 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    min-width: 245px;
+    user-select: none;
+  `;
+
+  box.innerHTML = `
+    <div id="pp-ctrl-header" style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;cursor:move;">
+      <strong style="font-size:12px;color:#38bdf8;">PayPal Inviter Control</strong>
+      <button id="pp-min-btn" title="Minimize" style="background:none;border:none;color:#94a3b8;font-size:14px;cursor:pointer;padding:0 4px;">—</button>
+    </div>
+    <div id="pp-ctrl-body">
+      <div id="pp-ctrl-banner" style="display:none;background:#14532d;border:1px solid #22c55e;color:#bbf7d0;padding:6px 8px;border-radius:6px;margin-bottom:8px;font-weight:bold;text-align:center;">
+        Ready — Enter mail, check & click Invite
+      </div>
+      <div id="pp-ctrl-status" style="margin-bottom:5px;color:#cbd5e1;">Status: Auto Done & Re-Open Ready</div>
+      <div id="pp-ctrl-queue" style="margin-bottom:4px;color:#94a3b8;font-size:11px;">Remaining: 0</div>
+      <div id="pp-ctrl-counts" style="margin-bottom:10px;font-size:11px;">
+        <span style="color:#4ade80;font-weight:bold;">Success: <span id="pp-success-num">0</span></span> |
+        <span style="color:#f87171;font-weight:bold;">Back: <span id="pp-back-num">0</span></span>
+      </div>
+      <div style="display:flex;gap:6px;margin-bottom:6px;">
+        <button id="pp-send-btn" style="flex:1;padding:7px 8px;border:none;border-radius:6px;font-weight:bold;cursor:pointer;background:#22c55e;color:#052e16;">
+          Open Modal
+        </button>
+        <button id="pp-pause-btn" style="flex:1;padding:7px 8px;border:none;border-radius:6px;font-weight:bold;cursor:pointer;background:#f59e0b;color:#0f172a;">
+          Pause
+        </button>
+      </div>
+      <button id="pp-report-btn" style="width:100%;padding:6px 8px;border:1px solid #475569;border-radius:6px;font-weight:bold;cursor:pointer;background:#1e293b;color:#e2e8f0;font-size:11px;">
+        View Success & Back Report
+      </button>
+      <div id="pp-report-panel" style="display:none;margin-top:8px;background:#020617;border:1px solid #334155;border-radius:6px;padding:8px;max-height:220px;overflow-y:auto;">
+        <div style="color:#4ade80;font-weight:bold;margin-bottom:3px;font-size:11px;">Success Mails:</div>
+        <textarea id="pp-panel-success" readonly style="width:100%;height:55px;background:#0f172a;color:#dcfce7;border:1px solid #1e293b;border-radius:4px;font-size:10px;box-sizing:border-box;margin-bottom:6px;"></textarea>
+        <div style="color:#f87171;font-weight:bold;margin-bottom:3px;font-size:11px;">Back Mails:</div>
+        <textarea id="pp-panel-back" readonly style="width:100%;height:55px;background:#0f172a;color:#fee2e2;border:1px solid #1e293b;border-radius:4px;font-size:10px;box-sizing:border-box;margin-bottom:6px;"></textarea>
+        <div style="display:flex;gap:6px;">
+          <button id="pp-copy-rep-btn" style="flex:1;padding:5px;border:none;border-radius:4px;background:#0284c7;color:#fff;font-size:10px;font-weight:bold;cursor:pointer;">Copy Both</button>
+          <button id="pp-close-rep-btn" style="flex:1;padding:5px;border:none;border-radius:4px;background:#475569;color:#fff;font-size:10px;font-weight:bold;cursor:pointer;">Close</button>
+        </div>
+      </div>
+    </div>
+  `;
+
+  document.body.appendChild(box);
+
+  const header = document.getElementById("pp-ctrl-header");
+  let isDragging = false;
+  let offsetX = 0;
+  let offsetY = 0;
+
+  header.addEventListener("mousedown", (e) => {
+    if (e.target.id === "pp-min-btn") return;
+    isDragging = true;
+    const rect = box.getBoundingClientRect();
+    offsetX = e.clientX - rect.left;
+    offsetY = e.clientY - rect.top;
+    box.style.right = "auto";
+    box.style.bottom = "auto";
+    box.style.left = `${rect.left}px`;
+    box.style.top = `${rect.top}px`;
+  });
+
+  document.addEventListener("mousemove", (e) => {
+    if (!isDragging) return;
+    box.style.left = `${e.clientX - offsetX}px`;
+    box.style.top = `${e.clientY - offsetY}px`;
+  });
+
+  document.addEventListener("mouseup", () => {
+    isDragging = false;
+  });
+
+  document.getElementById("pp-min-btn").addEventListener("click", () => {
+    const body = document.getElementById("pp-ctrl-body");
+    body.style.display = body.style.display === "none" ? "block" : "none";
+  });
+
+  document.getElementById("pp-send-btn").addEventListener("click", async () => {
+    if (!(await hasValidLicense())) {
+      await updateControlWidgetUI("License Required / Locked");
+      return;
+    }
+    await reopenInviteDeveloperModal();
+    await updateControlWidgetUI("Ready for next invite");
+  });
+
+  document
+    .getElementById("pp-pause-btn")
+    .addEventListener("click", async () => {
+      isPaused = !isPaused;
+      await safeStorageSet({ automationPaused: isPaused });
+      await updateControlWidgetUI();
+    });
+
+  document
+    .getElementById("pp-report-btn")
+    .addEventListener("click", async () => {
+      if (!(await hasValidLicense())) {
+        await updateControlWidgetUI("License Required / Locked");
+        return;
+      }
+      const panel = document.getElementById("pp-report-panel");
+      const isOpen = panel.style.display === "block";
+      panel.style.display = isOpen ? "none" : "block";
+      if (!isOpen) {
+        await populateReportPanel();
+      }
+    });
+
+  document.getElementById("pp-close-rep-btn").addEventListener("click", () => {
+    document.getElementById("pp-report-panel").style.display = "none";
+  });
+
+  document.getElementById("pp-copy-rep-btn").addEventListener("click", () => {
+    const s = document.getElementById("pp-panel-success")?.value || "";
+    const b = document.getElementById("pp-panel-back")?.value || "";
+    const text = `Success Mails:\n${s || "(None)"}\n\nBack Mails:\n${b || "(None)"}`;
+    navigator.clipboard?.writeText(text).catch(() => {});
+  });
+
+  updateControlWidgetUI();
+}
+
+async function populateReportPanel() {
+  if (!isExtensionValid()) {
+    cleanupInvalidContext();
+    return;
+  }
+  const sBox = document.getElementById("pp-panel-success");
+  const bBox = document.getElementById("pp-panel-back");
+  if (!sBox || !bBox) return;
+
+  const data = await safeStorageGet(["successMails", "backMails"]);
+  if (!data) return;
+  const successList = Array.isArray(data.successMails) ? data.successMails : [];
+  const backList = Array.isArray(data.backMails) ? data.backMails : [];
+
+  sBox.value = successList.join("\n");
+  bBox.value = backList.join("\n");
+}
+
+async function updateControlWidgetUI(customStatusText = "") {
+  if (!isExtensionValid()) {
+    cleanupInvalidContext();
+    return;
+  }
+
+  const statusEl = document.getElementById("pp-ctrl-status");
+  const queueEl = document.getElementById("pp-ctrl-queue");
+  const pauseBtn = document.getElementById("pp-pause-btn");
+  const bannerEl = document.getElementById("pp-ctrl-banner");
+  const successNumEl = document.getElementById("pp-success-num");
+  const backNumEl = document.getElementById("pp-back-num");
+  if (!statusEl || !queueEl || !pauseBtn) return;
+
+  const data = await safeStorageGet([
+    "inviteQueue",
+    "successMails",
+    "backMails",
+    "ppLicenseValid",
+  ]);
+  if (!data) return;
+  const queueList = Array.isArray(data.inviteQueue) ? data.inviteQueue : [];
+  const successList = Array.isArray(data.successMails) ? data.successMails : [];
+  const backList = Array.isArray(data.backMails) ? data.backMails : [];
+  const licenseOk = Boolean(data.ppLicenseValid);
+
+  queueEl.textContent = `Remaining: ${queueList.length}`;
+  if (successNumEl) successNumEl.textContent = successList.length;
+  if (backNumEl) backNumEl.textContent = backList.length;
+
+  const panel = document.getElementById("pp-report-panel");
+  if (panel && panel.style.display === "block") {
+    await populateReportPanel();
+  }
+
+  if (bannerEl) {
+    bannerEl.style.display = licenseOk && isLoginSuccess ? "block" : "none";
+  }
+
+  if (!licenseOk) {
+    statusEl.textContent = "Status: License Required / Locked";
+    statusEl.style.color = "#f87171";
+    return;
+  }
+
+  if (customStatusText) {
+    statusEl.textContent = `Status: ${customStatusText}`;
+    statusEl.style.color = "#38bdf8";
+    return;
+  }
+
+  if (isPaused) {
+    statusEl.textContent = "Status: Paused";
+    statusEl.style.color = "#fbbf24";
+    pauseBtn.textContent = "Play";
+    pauseBtn.style.background = "#38bdf8";
+    pauseBtn.style.color = "#082f49";
+  } else {
+    statusEl.textContent = "Status: Auto Done & Re-Open Ready";
+    statusEl.style.color = "#4ade80";
+    pauseBtn.textContent = "Pause";
+    pauseBtn.style.background = "#f59e0b";
+    pauseBtn.style.color = "#0f172a";
+  }
+}
+
+if (isExtensionValid() && chrome.runtime?.onMessage) {
+  chrome.runtime.onMessage.addListener((request) => {
+    if (!isExtensionValid()) {
+      cleanupInvalidContext();
+      return;
+    }
+    if (request.action === "runInviteNow") {
+      hasValidLicense().then(async (ok) => {
+        if (!ok) {
+          await updateControlWidgetUI("License Required / Locked");
+          return;
+        }
+        await reopenInviteDeveloperModal();
+        await updateControlWidgetUI("Ready for next invite");
+      });
+    }
+  });
+}
+
+if (isExtensionValid() && chrome.storage?.onChanged) {
+  chrome.storage.onChanged.addListener((changes, areaName) => {
+    if (areaName !== "local" || !isExtensionValid()) return;
+    if (
+      changes.successMails ||
+      changes.backMails ||
+      changes.inviteQueue ||
+      changes.ppLicenseValid
+    ) {
+      updateControlWidgetUI();
+    }
+  });
+}
+
+// ---------------- Separate Part 1: Login + TOTP 2FA + 1x Refresh + Auto Done Guard ----------------
+if (isExtensionValid()) {
+  attachManualInviteListeners();
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", createControlWidget);
+  } else {
+    createControlWidget();
+  }
+
+  // Fallback watcher if "We've emailed an invitation..." screen appears with a Done button
+  setInterval(async () => {
+    if (!isExtensionValid() || manualWatcherRunning) return;
+    if (!(await hasValidLicense())) return;
+    if (isInvitationSentConfirmationVisible()) {
+      const doneBtn = findDoneButtonAfterInvite();
+      if (doneBtn) {
+        simulateRealClick(doneBtn);
+        if (lastTypedInviteEmail) {
+          await recordSuccessMail(lastTypedInviteEmail);
+          await removeSentEmailFromStorage(lastTypedInviteEmail);
+          lastTypedInviteEmail = "";
+        }
+        await sleep(350);
+        await reopenInviteDeveloperModal();
+        await updateControlWidgetUI();
+      }
+    }
+  }, 500);
+
+  safeStorageGet([
+    "ppEmail",
+    "ppPass",
+    "ppTotpSecret",
+    "shouldAutoLogin",
+    "waitingForManual2FA",
+    "refreshCountLeft",
+    "automationPaused",
+    "loginSuccessShown",
+  ]).then(async (data) => {
+    if (!data || !isExtensionValid()) return;
+
+    isPaused = Boolean(data.automationPaused);
+    isLoginSuccess = Boolean(data.loginSuccessShown);
+    createControlWidget();
+    await updateControlWidgetUI();
+
+    const licenseOk = await hasValidLicense();
+    if (!licenseOk) {
+      await updateControlWidgetUI("License Required / Locked");
+      return;
+    }
+
+    const refreshLeft = Number(data.refreshCountLeft || 0);
+    if (
+      !data.shouldAutoLogin &&
+      !data.waitingForManual2FA &&
+      refreshLeft <= 0
+    ) {
+      return;
+    }
+
+    let emailFilled = false;
+    let passFilled = false;
+    let focusedOnce = false;
+    let reloadScheduled = false;
+    let twoFaAttempted = false;
+
+    loginTimer = setInterval(async () => {
+      if (!isExtensionValid()) {
+        cleanupInvalidContext();
+        return;
+      }
+
+      if (!(await hasValidLicense())) {
+        await updateControlWidgetUI("License Required / Locked");
+        return;
+      }
+
+      createControlWidget();
+
+      if (isPaused) {
+        await updateControlWidgetUI();
+        return;
+      }
+
+      if (isLoggedInUsersPage()) {
+        if (refreshLeft > 0 && !reloadScheduled) {
+          reloadScheduled = true;
+          clearInterval(loginTimer);
+
+          const nextCount = refreshLeft - 1;
+          const markLoginSuccess = nextCount <= 0;
+
+          await safeStorageSet({
+            shouldAutoLogin: false,
+            waitingForManual2FA: false,
+            refreshCountLeft: nextCount,
+            loginSuccessShown: markLoginSuccess,
+          });
+
+          setTimeout(() => {
+            window.location.reload();
+          }, 450);
+        } else if (refreshLeft <= 0) {
+          isLoginSuccess = true;
+          await safeStorageSet({
+            shouldAutoLogin: false,
+            waitingForManual2FA: false,
+            refreshCountLeft: 0,
+            loginSuccessShown: true,
+          });
+          clearInterval(loginTimer);
+          await updateControlWidgetUI();
+        }
+        return;
+      }
+
+      if (isTwoFactorScreen()) {
+        if (!twoFaAttempted && data.ppTotpSecret) {
+          twoFaAttempted = true;
+          await safeStorageSet({
+            shouldAutoLogin: false,
+            waitingForManual2FA: false,
+          });
+          await tryAutoFillTwoFactor(data.ppTotpSecret);
+          return;
+        }
+
+        if (!data.waitingForManual2FA) {
+          await safeStorageSet({
+            shouldAutoLogin: false,
+            waitingForManual2FA: true,
+          });
+        }
+
+        if (!focusedOnce) {
+          const firstBox = document.querySelector(
+            "input[maxlength='1'], input[type='tel'], input[type='text']",
+          );
+          if (firstBox && firstBox.offsetParent !== null) {
+            firstBox.focus();
+            focusedOnce = true;
+          }
+        }
+        return;
+      }
+
+      if (data.shouldAutoLogin) {
+        const emailField = document.querySelector("#email");
+        const nextBtn = document.querySelector("#btnNext");
+        if (
+          data.ppEmail &&
+          emailField &&
+          !emailFilled &&
+          emailField.offsetParent !== null
+        ) {
+          setNativeValue(emailField, data.ppEmail);
+          emailFilled = true;
+          if (nextBtn && !nextBtn.disabled) {
+            setTimeout(() => nextBtn.click(), 180);
+          }
+        }
+
+        const passField = document.querySelector("#password");
+        const loginBtn = document.querySelector("#btnLogin");
+        if (
+          data.ppPass &&
+          passField &&
+          !passFilled &&
+          passField.offsetParent !== null
+        ) {
+          setNativeValue(passField, data.ppPass);
+          passFilled = true;
+          if (loginBtn && !loginBtn.disabled) {
+            setTimeout(() => loginBtn.click(), 200);
+          }
+        }
+      }
+    }, 250);
+
+    setTimeout(() => {
+      if (loginTimer) clearInterval(loginTimer);
+    }, 180000);
+  });
+}
